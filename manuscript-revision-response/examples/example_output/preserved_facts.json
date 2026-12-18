@@ -1,0 +1,141 @@
+{
+  "baseline": {
+    "numbers": 20,
+    "unique_number_unit_keys": 14,
+    "citations": 3,
+    "stats_tokens": [
+      "n = 21",
+      "p < 0.05",
+      "p = 0.03",
+      "p = 0.04",
+      "significant"
+    ]
+  },
+  "revised": {
+    "numbers": 23,
+    "citations": 5
+  },
+  "preserved": [
+    {
+      "key": "42|patients",
+      "value": "42",
+      "unit": "patients",
+      "baseline_occurrences": 3,
+      "revised_occurrences": 3
+    },
+    {
+      "key": "12.5|%",
+      "value": "12.5",
+      "unit": "%",
+      "baseline_occurrences": 2,
+      "revised_occurrences": 2
+    },
+    {
+      "key": "24.0|%",
+      "value": "24.0",
+      "unit": "%",
+      "baseline_occurrences": 2,
+      "revised_occurrences": 2
+    },
+    {
+      "key": "0.03",
+      "value": "0.03",
+      "unit": "",
+      "baseline_occurrences": 2,
+      "revised_occurrences": 2
+    },
+    {
+      "key": "2019",
+      "value": "2019",
+      "unit": "",
+      "baseline_occurrences": 2,
+      "revised_occurrences": 2
+    },
+    {
+      "key": "2020",
+      "value": "2020",
+      "unit": "",
+      "baseline_occurrences": 1,
+      "revised_occurrences": 2
+    },
+    {
+      "key": "12|weeks",
+      "value": "12",
+      "unit": "weeks",
+      "baseline_occurrences": 1,
+      "revised_occurrences": 1
+    },
+    {
+      "key": "12",
+      "value": "12",
+      "unit": "",
+      "baseline_occurrences": 4,
+      "revised_occurrences": 4
+    },
+    {
+      "key": "0.05",
+      "value": "0.05",
+      "unit": "",
+      "baseline_occurrences": 1,
+      "revised_occurrences": 1
+    },
+    {
+      "key": "21",
+      "value": "21",
+      "unit": "",
+      "baseline_occurrences": 1,
+      "revised_occurrences": 1
+    },
+    {
+      "key": "1,240",
+      "value": "1,240",
+      "unit": "",
+      "baseline_occurrences": 1,
+      "revised_occurrences": 1
+    },
+    {
+      "key": "1,810",
+      "value": "1,810",
+      "unit": "",
+      "baseline_occurrences": 1,
+      "revised_occurrences": 1
+    },
+    {
+      "key": "0.04",
+      "value": "0.04",
+      "unit": "",
+      "baseline_occurrences": 1,
+      "revised_occurrences": 1
+    },
+    {
+      "key": "2018",
+      "value": "2018",
+      "unit": "",
+      "baseline_occurrences": 1,
+      "revised_occurrences": 1
+    }
+  ],
+  "changed": [],
+  "unexplained_missing": [],
+  "citations": {
+    "baseline_markers": [
+      "[1,2]",
+      "[1]",
+      "[2]"
+    ],
+    "revised_markers": [
+      "[1,2]",
+      "[1]",
+      "[2]",
+      "[3]"
+    ],
+    "missing_verbatim": []
+  },
+  "rule": "numbers/units/citations/terms must not change unless an applied edit documents the change with facts_exception",
+  "summary": {
+    "preserved": 14,
+    "changed_documented": 0,
+    "changed_undocumented": 0,
+    "unexplained_missing": 0
+  }
+}

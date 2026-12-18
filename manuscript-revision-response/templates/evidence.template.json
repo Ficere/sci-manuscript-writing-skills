@@ -1,0 +1,14 @@
+{
+  "items": [
+    {"id": "EV1", "comment_id": "C2", "sub_requirement_ids": ["C2.5"],
+     "type": "data", "status": "planned",
+     "description": "what evidence is needed / provided",
+     "source": {"file": "materials/reviewer-comments.md", "quote": "exact quote of the request"},
+     "cannot_do_reason": "why it cannot be provided (required when status != provided)",
+     "alternative": "what was done instead"},
+    {"id": "EV2", "comment_id": "C1", "sub_requirement_ids": ["C1.1"],
+     "type": "text", "status": "provided",
+     "description": "text change already in the revised manuscript (E01)",
+     "source": null, "cannot_do_reason": null, "alternative": null}
+  ]
+}

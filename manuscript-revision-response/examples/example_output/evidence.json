@@ -1,0 +1,70 @@
+{
+  "items": [
+    {
+      "id": "EV1",
+      "comment_id": "C2",
+      "sub_requirement_ids": [
+        "C2.5"
+      ],
+      "type": "data",
+      "status": "planned",
+      "description": "Public repository deposit of raw flow-cytometry data and analysis code",
+      "source": {
+        "file": "materials/reviewer-comments.md",
+        "quote": "Please provide the raw data and analysis code in a public repository."
+      },
+      "cannot_do_reason": "No repository identifier or deposit record is present in the supplied materials; authors must deposit the data and add the DOI.",
+      "alternative": "Commitment statement added in the Data availability section (E05)."
+    },
+    {
+      "id": "EV2",
+      "comment_id": "C3",
+      "sub_requirement_ids": [
+        "C3.1"
+      ],
+      "type": "other",
+      "status": "partial",
+      "description": "IRB approval number, informed-consent statement and animal-ethics approval",
+      "source": {
+        "file": "materials/reviewer-comments.md",
+        "quote": "please add the institutional review board approval number and informed-consent statement"
+      },
+      "cannot_do_reason": "Approval numbers are not present in the supplied baseline; placeholders marked '[to be confirmed by the authors]' were inserted.",
+      "alternative": "Ethics statement section added (E06); numbers to be filled by the authors."
+    },
+    {
+      "id": "EV3",
+      "comment_id": "C4",
+      "sub_requirement_ids": [
+        "C4.1"
+      ],
+      "type": "citation",
+      "status": "partial",
+      "description": "Citation of the 2020 Clinical Cancer Research study on IL-6 and checkpoint blockade",
+      "source": {
+        "file": "materials/reviewer-comments.md",
+        "quote": "for example the 2020 Clinical Cancer Research study"
+      },
+      "cannot_do_reason": "Full bibliographic details (authors, title, volume, pages, DOI) were not supplied; reference [3] is a placeholder to be completed by the authors.",
+      "alternative": "Citation and a sentence on how the study extends prior work added (E07, E08)."
+    },
+    {
+      "id": "EV4",
+      "comment_id": "C1",
+      "sub_requirement_ids": [
+        "C1.1",
+        "C1.2",
+        "C1.3"
+      ],
+      "type": "text",
+      "status": "provided",
+      "description": "Causal claims tempered in Abstract, Results and Discussion; small-cohort limitation added",
+      "source": {
+        "file": "materials/manuscript-baseline.md",
+        "quote": "Our findings demonstrate that IL-6 blockade reverses T-cell exhaustion and suggest this therapy could cure solid tumors."
+      },
+      "cannot_do_reason": null,
+      "alternative": null
+    }
+  ]
+}

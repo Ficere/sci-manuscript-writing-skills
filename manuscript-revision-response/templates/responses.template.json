@@ -1,0 +1,13 @@
+{
+  "responses": [
+    {"comment_id": "C1", "sub_requirement_ids": ["C1.1", "C1.2"],
+     "decision": "accepted", "tone": "accept",
+     "response_text": "Substantive point-by-point reply: what was decided, what changed, why.",
+     "edit_ids": ["E01"], "evidence_ids": [], "limitations": ""},
+    {"comment_id": "C2", "sub_requirement_ids": ["C2.5"],
+     "decision": "partially_accepted", "tone": "accept",
+     "response_text": "Reply explaining the part that was done and the part that cannot be done here.",
+     "edit_ids": ["E05"], "evidence_ids": ["EV1"],
+     "limitations": "What remains open and who must act."}
+  ]
+}

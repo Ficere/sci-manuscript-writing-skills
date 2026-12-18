@@ -1,0 +1,160 @@
+{
+  "case_id": "SYNTH-REVISION-01",
+  "status": "completed",
+  "deliverable": "revised_manuscript.md",
+  "preserved_facts": "preserved_facts.json",
+  "evidence_map": "evidence_checklist.md",
+  "change_log": "change_map.md",
+  "deliverables": {
+    "revised_manuscript": "revised_manuscript.md",
+    "response_letter": "response_letter.md",
+    "change_map_json": "change_map.json",
+    "change_map_md": "change_map.md",
+    "edit_results": "edit_results.json",
+    "evidence": "evidence_checklist.md",
+    "evidence_json": "evidence.json",
+    "preserved_facts": "preserved_facts.json",
+    "version_ledger": "version_ledger.json",
+    "changes": "changes.md",
+    "comments": "comments_parsed.json",
+    "responses": "responses.json",
+    "edit_manifest": "edit_manifest.json"
+  },
+  "absolute_paths": {
+    "revised_manuscript": "/app/output/revised_manuscript.md",
+    "response_letter": "/app/output/response_letter.md",
+    "change_map_json": "/app/output/change_map.json",
+    "change_map_md": "/app/output/change_map.md",
+    "edit_results": "/app/output/edit_results.json",
+    "evidence": "/app/output/evidence_checklist.md",
+    "evidence_json": "/app/output/evidence.json",
+    "preserved_facts": "/app/output/preserved_facts.json",
+    "version_ledger": "/app/output/version_ledger.json",
+    "changes": "/app/output/changes.md",
+    "comments": "/app/output/comments_parsed.json",
+    "responses": "/app/output/responses.json",
+    "edit_manifest": "/app/output/edit_manifest.json"
+  },
+  "counts": {
+    "comments": 5,
+    "sub_requirements": 11,
+    "responses": 6,
+    "edits_applied": 9,
+    "edits_failed": 0,
+    "evidence_items": 4,
+    "anchors_verified": 9
+  },
+  "checks": {
+    "all_subrequirements_covered": true,
+    "all_edits_applied": true,
+    "all_edit_anchors_verified": true,
+    "accepted_claims_backed_by_edits": true,
+    "evidence_rules_passed": true,
+    "facts": {
+      "preserved": 14,
+      "changed_documented": 0,
+      "changed_undocumented": 0,
+      "unexplained_missing": 0
+    },
+    "gate": "PASS"
+  },
+  "responses_summary": [
+    {
+      "comment_id": "C1",
+      "sub_requirement_ids": [
+        "C1.1",
+        "C1.2",
+        "C1.3"
+      ],
+      "decision": "accepted",
+      "tone": "accept",
+      "edit_ids": [
+        "E01",
+        "E02",
+        "E03"
+      ],
+      "evidence_ids": [
+        "EV4"
+      ]
+    },
+    {
+      "comment_id": "C2",
+      "sub_requirement_ids": [
+        "C2.1",
+        "C2.2",
+        "C2.3",
+        "C2.4"
+      ],
+      "decision": "accepted",
+      "tone": "accept",
+      "edit_ids": [
+        "E04"
+      ],
+      "evidence_ids": []
+    },
+    {
+      "comment_id": "C2",
+      "sub_requirement_ids": [
+        "C2.5"
+      ],
+      "decision": "partially_accepted",
+      "tone": "accept",
+      "edit_ids": [
+        "E05"
+      ],
+      "evidence_ids": [
+        "EV1"
+      ]
+    },
+    {
+      "comment_id": "C3",
+      "sub_requirement_ids": [
+        "C3.1"
+      ],
+      "decision": "partially_accepted",
+      "tone": "accept",
+      "edit_ids": [
+        "E06"
+      ],
+      "evidence_ids": [
+        "EV2"
+      ]
+    },
+    {
+      "comment_id": "C4",
+      "sub_requirement_ids": [
+        "C4.1"
+      ],
+      "decision": "accepted",
+      "tone": "accept",
+      "edit_ids": [
+        "E07",
+        "E08"
+      ],
+      "evidence_ids": [
+        "EV3"
+      ]
+    },
+    {
+      "comment_id": "C5",
+      "sub_requirement_ids": [
+        "C5.1"
+      ],
+      "decision": "accepted",
+      "tone": "accept",
+      "edit_ids": [
+        "E09"
+      ],
+      "evidence_ids": []
+    }
+  ],
+  "uncertainty": [
+    "Repository deposit and DOI pending author action; only the commitment statement is in the revised manuscript.",
+    "IRB and animal-committee approval numbers are missing from the supplied materials and remain to be confirmed by the authors.",
+    "Full bibliographic details of the 2020 Clinical Cancer Research study were not supplied in the baseline materials; reference [3] is a placeholder that must be completed by the authors."
+  ],
+  "warnings": [],
+  "errors": [],
+  "generated_at": "2026-12-18T23:34:21Z",
+  "contract_source": "/input/case.json"
+}

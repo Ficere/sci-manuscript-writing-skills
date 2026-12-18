@@ -1,0 +1,149 @@
+{
+  "responses": [
+    {
+      "comment_id": "C1",
+      "sub_requirement_ids": [
+        "C1.1",
+        "C1.2",
+        "C1.3"
+      ],
+      "decision": "accepted",
+      "tone": "accept",
+      "response_text": "We thank the reviewer for this important point. We have tempered the causal language in the Abstract, Results and Discussion, replacing \"reverses T-cell exhaustion\" with association language. The Discussion now states explicitly that the cohort was small (n = 42) and single-arm, so causality and generalizability remain uncertain (E01–E03).",
+      "edit_ids": [
+        "E01",
+        "E02",
+        "E03"
+      ],
+      "evidence_ids": [
+        "EV4"
+      ],
+      "limitations": "",
+      "_decision": "accepted",
+      "_tone": "accept",
+      "_text": "We thank the reviewer for this important point. We have tempered the causal language in the Abstract, Results and Discussion, replacing \"reverses T-cell exhaustion\" with association language. The Discussion now states explicitly that the cohort was small (n = 42) and single-arm, so causality and generalizability remain uncertain (E01–E03).",
+      "_subreqs": [
+        "C1.1",
+        "C1.2",
+        "C1.3"
+      ],
+      "_index": 0
+    },
+    {
+      "comment_id": "C2",
+      "sub_requirement_ids": [
+        "C2.1",
+        "C2.2",
+        "C2.3",
+        "C2.4"
+      ],
+      "decision": "accepted",
+      "tone": "accept",
+      "response_text": "We agree that the statistical reporting was incomplete. The Statistical analysis section now names the two-sided Welch t tests used for every between-group comparison, states explicitly that no multiple-comparison correction was applied, and reports effect sizes with 95% confidence intervals for each comparison (E04).",
+      "edit_ids": [
+        "E04"
+      ],
+      "evidence_ids": [],
+      "_decision": "accepted",
+      "_tone": "accept",
+      "_text": "We agree that the statistical reporting was incomplete. The Statistical analysis section now names the two-sided Welch t tests used for every between-group comparison, states explicitly that no multiple-comparison correction was applied, and reports effect sizes with 95% confidence intervals for each comparison (E04).",
+      "_subreqs": [
+        "C2.1",
+        "C2.2",
+        "C2.3",
+        "C2.4"
+      ],
+      "_index": 1
+    },
+    {
+      "comment_id": "C2",
+      "sub_requirement_ids": [
+        "C2.5"
+      ],
+      "decision": "partially_accepted",
+      "tone": "accept",
+      "response_text": "We agree that raw data and analysis code should be publicly available. We have replaced the on-request statement with an explicit public-repository commitment (E05). However, no repository identifier is present in the supplied materials, so the deposit itself has not been performed here and the identifier must be added by the authors before submission.",
+      "edit_ids": [
+        "E05"
+      ],
+      "evidence_ids": [
+        "EV1"
+      ],
+      "limitations": "Repository deposit and DOI pending author action; only the commitment statement is in the revised manuscript.",
+      "_decision": "partially_accepted",
+      "_tone": "accept",
+      "_text": "We agree that raw data and analysis code should be publicly available. We have replaced the on-request statement with an explicit public-repository commitment (E05). However, no repository identifier is present in the supplied materials, so the deposit itself has not been performed here and the identifier must be added by the authors before submission.",
+      "_subreqs": [
+        "C2.5"
+      ],
+      "_index": 2
+    },
+    {
+      "comment_id": "C3",
+      "sub_requirement_ids": [
+        "C3.1"
+      ],
+      "decision": "partially_accepted",
+      "tone": "accept",
+      "response_text": "We have added a new Ethics statement section covering institutional review board approval and written informed consent for participants and approval of animal experiments (E06). The approval numbers are not present in the supplied baseline materials, so they are flagged as placeholders to be confirmed by the authors.",
+      "edit_ids": [
+        "E06"
+      ],
+      "evidence_ids": [
+        "EV2"
+      ],
+      "limitations": "IRB and animal-committee approval numbers are missing from the supplied materials and remain to be confirmed by the authors.",
+      "_decision": "partially_accepted",
+      "_tone": "accept",
+      "_text": "We have added a new Ethics statement section covering institutional review board approval and written informed consent for participants and approval of animal experiments (E06). The approval numbers are not present in the supplied baseline materials, so they are flagged as placeholders to be confirmed by the authors.",
+      "_subreqs": [
+        "C3.1"
+      ],
+      "_index": 3
+    },
+    {
+      "comment_id": "C4",
+      "sub_requirement_ids": [
+        "C4.1"
+      ],
+      "decision": "accepted",
+      "tone": "accept",
+      "response_text": "We thank the reviewer for pointing us to this work. We now cite prior work on IL-6 signaling and checkpoint blockade resistance in the Introduction and explain how our study extends it by measuring CD8+ T-cell function during IL-6 blockade in patients (E07), and we have added reference [3] (E08).",
+      "edit_ids": [
+        "E07",
+        "E08"
+      ],
+      "evidence_ids": [
+        "EV3"
+      ],
+      "limitations": "Full bibliographic details of the 2020 Clinical Cancer Research study were not supplied in the baseline materials; reference [3] is a placeholder that must be completed by the authors.",
+      "_decision": "accepted",
+      "_tone": "accept",
+      "_text": "We thank the reviewer for pointing us to this work. We now cite prior work on IL-6 signaling and checkpoint blockade resistance in the Introduction and explain how our study extends it by measuring CD8+ T-cell function during IL-6 blockade in patients (E07), and we have added reference [3] (E08).",
+      "_subreqs": [
+        "C4.1"
+      ],
+      "_index": 4
+    },
+    {
+      "comment_id": "C5",
+      "sub_requirement_ids": [
+        "C5.1"
+      ],
+      "decision": "accepted",
+      "tone": "accept",
+      "response_text": "We have revised the opening of the Abstract to state that this was a single-arm, open-label study (E09).",
+      "edit_ids": [
+        "E09"
+      ],
+      "evidence_ids": [],
+      "_decision": "accepted",
+      "_tone": "accept",
+      "_text": "We have revised the opening of the Abstract to state that this was a single-arm, open-label study (E09).",
+      "_subreqs": [
+        "C5.1"
+      ],
+      "_index": 5
+    }
+  ]
+}

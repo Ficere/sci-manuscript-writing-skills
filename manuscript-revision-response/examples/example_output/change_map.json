@@ -1,0 +1,446 @@
+{
+  "baseline": {
+    "file": "/app/work/baseline.md",
+    "sha256": "6b9be47cf3a907bafcbb778e740fb1260fb7ee8a84f4fc4bd87bc462de09b24c",
+    "paragraphs": 11
+  },
+  "revised": {
+    "file": "revised_manuscript.md",
+    "sha256": "065130fb5483a6ac9c8cdcc2c8ee2d1a9eb17f048549006ef575ede7018d3840",
+    "paragraphs": 14
+  },
+  "edits": [
+    {
+      "id": "E09",
+      "op": "replace",
+      "applied": true,
+      "comment_ids": [
+        "C5"
+      ],
+      "sub_requirement_ids": [
+        "C5.1"
+      ],
+      "reason": "State the study design explicitly in the Abstract.",
+      "evidence_ids": [],
+      "facts_exception": null,
+      "baseline_location": {
+        "paragraph_id": "P001",
+        "section": "abstract",
+        "line_start": 5,
+        "line_end": 5,
+        "span": [
+          149,
+          247
+        ],
+        "quote": "Here we show that anti-IL-6 treatment increased IFN-γ+ CD8+ T cells in patients with solid tumors."
+      },
+      "revised_location": {
+        "paragraph_id": "P001",
+        "section": "abstract",
+        "line_start": 5,
+        "line_end": 5,
+        "quote": "In this single-arm, open-label study, we show that anti-IL-6 treatment increased IFN-γ+ CD8+ T cells in patients with solid tumors.",
+        "verified": true
+      },
+      "before_preview": "Here we show that anti-IL-6 treatment increased IFN-γ+ CD8+ T cells in patients with solid tumors.",
+      "after_preview": "In this single-arm, open-label study, we show that anti-IL-6 treatment increased IFN-γ+ CD8+ T cells in patients with solid tumors.",
+      "chars_added": 33
+    },
+    {
+      "id": "E01",
+      "op": "replace",
+      "applied": true,
+      "comment_ids": [
+        "C1"
+      ],
+      "sub_requirement_ids": [
+        "C1.1",
+        "C1.2"
+      ],
+      "reason": "Temper the causal conclusion in the Abstract and state the small-cohort limitation.",
+      "evidence_ids": [
+        "EV4"
+      ],
+      "facts_exception": null,
+      "baseline_location": {
+        "paragraph_id": "P001",
+        "section": "abstract",
+        "line_start": 5,
+        "line_end": 5,
+        "span": [
+          358,
+          416
+        ],
+        "quote": "We conclude that IL-6 blockade reverses T-cell exhaustion."
+      },
+      "revised_location": {
+        "paragraph_id": "P001",
+        "section": "abstract",
+        "line_start": 5,
+        "line_end": 5,
+        "quote": "We conclude that IL-6 blockade is associated with improved CD8+ T-cell function; the small sample size limits causal inference.",
+        "verified": true
+      },
+      "before_preview": "We conclude that IL-6 blockade reverses T-cell exhaustion.",
+      "after_preview": "We conclude that IL-6 blockade is associated with improved CD8+ T-cell function; the small sample size limits causal inference.",
+      "chars_added": 69
+    },
+    {
+      "id": "E07",
+      "op": "insert_after_paragraph",
+      "applied": true,
+      "comment_ids": [
+        "C4"
+      ],
+      "sub_requirement_ids": [
+        "C4.1"
+      ],
+      "reason": "Cite prior work on IL-6 and checkpoint blockade and state how the present study extends it.",
+      "evidence_ids": [
+        "EV3"
+      ],
+      "facts_exception": null,
+      "baseline_location": {
+        "paragraph_id": "P002",
+        "section": "introduction",
+        "line_start": 9,
+        "line_end": 9,
+        "span": [
+          764,
+          764
+        ],
+        "quote": ""
+      },
+      "revised_location": {
+        "paragraph_id": "P003",
+        "section": "introduction",
+        "line_start": 11,
+        "line_end": 11,
+        "quote": "Prior work on IL-6 signaling and checkpoint blockade resistance has been reported [3]; here we extend those observations by measuring CD8+ T",
+        "verified": true
+      },
+      "before_preview": "",
+      "after_preview": "Prior work on IL-6 signaling and checkpoint blockade resistance has been reported [3]; here we extend those observations by measuring CD8+ T-cell function during IL-6 blockade in p",
+      "chars_added": 190
+    },
+    {
+      "id": "E04",
+      "op": "replace",
+      "applied": true,
+      "comment_ids": [
+        "C2"
+      ],
+      "sub_requirement_ids": [
+        "C2.1",
+        "C2.2",
+        "C2.3",
+        "C2.4"
+      ],
+      "reason": "Specify the test, state explicitly that no multiple-comparison correction was applied, and add effect sizes with 95% CIs.",
+      "evidence_ids": [],
+      "facts_exception": null,
+      "baseline_location": {
+        "paragraph_id": "P005",
+        "section": "methods",
+        "line_start": 23,
+        "line_end": 23,
+        "span": [
+          1210,
+          1275
+        ],
+        "quote": "Two-sided t tests were used; p < 0.05 was considered significant."
+      },
+      "revised_location": {
+        "paragraph_id": "P006",
+        "section": "methods",
+        "line_start": 25,
+        "line_end": 25,
+        "quote": "Two-sided Welch t tests were used for all between-group comparisons; p < 0.05 was considered significant. No multiple-comparison correction",
+        "verified": true
+      },
+      "before_preview": "Two-sided t tests were used; p < 0.05 was considered significant.",
+      "after_preview": "Two-sided Welch t tests were used for all between-group comparisons; p < 0.05 was considered significant. No multiple-comparison correction was applied; effect sizes with 95% confi",
+      "chars_added": 165
+    },
+    {
+      "id": "E06",
+      "op": "insert_after_section",
+      "applied": true,
+      "comment_ids": [
+        "C3"
+      ],
+      "sub_requirement_ids": [
+        "C3.1"
+      ],
+      "reason": "Add the missing ethics statement covering human and animal work; approval numbers are placeholders pending author confirmation.",
+      "evidence_ids": [
+        "EV2"
+      ],
+      "facts_exception": null,
+      "baseline_location": {
+        "paragraph_id": "P006",
+        "section": "methods",
+        "line_start": 27,
+        "line_end": 27,
+        "span": [
+          1398,
+          1398
+        ],
+        "quote": ""
+      },
+      "revised_location": {
+        "paragraph_id": "P008",
+        "section": "ethics",
+        "line_start": 33,
+        "line_end": 33,
+        "quote": "The study protocol was approved by the institutional review board (approval number to be confirmed by the authors). All participants provide",
+        "verified": true
+      },
+      "before_preview": "",
+      "after_preview": "## Ethics statement The study protocol was approved by the institutional review board (approval number to be confirmed by the authors). All participants provided written informed c",
+      "chars_added": 325
+    },
+    {
+      "id": "E02",
+      "op": "replace",
+      "applied": true,
+      "comment_ids": [
+        "C1"
+      ],
+      "sub_requirement_ids": [
+        "C1.1"
+      ],
+      "reason": "Replace causal wording in Results with association language.",
+      "evidence_ids": [
+        "EV4"
+      ],
+      "facts_exception": null,
+      "baseline_location": {
+        "paragraph_id": "P007",
+        "section": "results",
+        "line_start": 31,
+        "line_end": 31,
+        "span": [
+          1675,
+          1740
+        ],
+        "quote": "These results demonstrate that IL-6 blockade reverses exhaustion."
+      },
+      "revised_location": {
+        "paragraph_id": "P009",
+        "section": "results",
+        "line_start": 38,
+        "line_end": 38,
+        "quote": "These results show that IL-6 blockade is associated with reduced markers of exhaustion; causality cannot be established from this single-arm",
+        "verified": true
+      },
+      "before_preview": "These results demonstrate that IL-6 blockade reverses exhaustion.",
+      "after_preview": "These results show that IL-6 blockade is associated with reduced markers of exhaustion; causality cannot be established from this single-arm cohort.",
+      "chars_added": 83
+    },
+    {
+      "id": "E03",
+      "op": "replace",
+      "applied": true,
+      "comment_ids": [
+        "C1"
+      ],
+      "sub_requirement_ids": [
+        "C1.1",
+        "C1.2"
+      ],
+      "reason": "Temper Discussion claims, remove cure claim, add an explicit small-cohort limitation.",
+      "evidence_ids": [
+        "EV4"
+      ],
+      "facts_exception": null,
+      "baseline_location": {
+        "paragraph_id": "P008",
+        "section": "discussion",
+        "line_start": 35,
+        "line_end": 35,
+        "span": [
+          1757,
+          1877
+        ],
+        "quote": "Our findings demonstrate that IL-6 blockade reverses T-cell exhaustion and suggest this therapy could cure solid tumors."
+      },
+      "revised_location": {
+        "paragraph_id": "P010",
+        "section": "discussion",
+        "line_start": 42,
+        "line_end": 42,
+        "quote": "Our findings suggest that IL-6 blockade may improve CD8+ T-cell function. Because the cohort was small (n = 42) and single-arm, causality an",
+        "verified": true
+      },
+      "before_preview": "Our findings demonstrate that IL-6 blockade reverses T-cell exhaustion and suggest this therapy could cure solid tumors.",
+      "after_preview": "Our findings suggest that IL-6 blockade may improve CD8+ T-cell function. Because the cohort was small (n = 42) and single-arm, causality and generalizability remain uncertain.",
+      "chars_added": 56
+    },
+    {
+      "id": "E05",
+      "op": "replace",
+      "applied": true,
+      "comment_ids": [
+        "C2"
+      ],
+      "sub_requirement_ids": [
+        "C2.5"
+      ],
+      "reason": "Replace on-request statement with a public-deposit commitment; repository ID still pending author action.",
+      "evidence_ids": [
+        "EV1"
+      ],
+      "facts_exception": null,
+      "baseline_location": {
+        "paragraph_id": "P009",
+        "section": "data_availability",
+        "line_start": 39,
+        "line_end": 39,
+        "span": [
+          1901,
+          1942
+        ],
+        "quote": "Data are available on reasonable request."
+      },
+      "revised_location": {
+        "paragraph_id": "P011",
+        "section": "data_availability",
+        "line_start": 46,
+        "line_end": 46,
+        "quote": "Data and analysis code will be deposited in a public repository; the repository identifier will be added by the authors before submission.",
+        "verified": true
+      },
+      "before_preview": "Data are available on reasonable request.",
+      "after_preview": "Data and analysis code will be deposited in a public repository; the repository identifier will be added by the authors before submission.",
+      "chars_added": 97
+    },
+    {
+      "id": "E08",
+      "op": "insert_after_section",
+      "applied": true,
+      "comment_ids": [
+        "C4"
+      ],
+      "sub_requirement_ids": [
+        "C4.1"
+      ],
+      "reason": "Add the new reference entry [3] corresponding to the citation inserted in the Introduction; bibliographic details need author completion.",
+      "evidence_ids": [
+        "EV3"
+      ],
+      "facts_exception": null,
+      "baseline_location": {
+        "paragraph_id": "P011",
+        "section": "references",
+        "line_start": 45,
+        "line_end": 45,
+        "span": [
+          2167,
+          2167
+        ],
+        "quote": ""
+      },
+      "revised_location": {
+        "paragraph_id": "P014",
+        "section": "references",
+        "line_start": 54,
+        "line_end": 54,
+        "quote": "[3] Clinical Cancer Research (2020) study on IL-6 signaling and checkpoint blockade (full citation details to be confirmed by the authors).",
+        "verified": true
+      },
+      "before_preview": "",
+      "after_preview": "[3] Clinical Cancer Research (2020) study on IL-6 signaling and checkpoint blockade (full citation details to be confirmed by the authors).",
+      "chars_added": 142
+    }
+  ],
+  "failed_edits": [],
+  "paragraph_diff": [
+    {
+      "op": "replace",
+      "baseline_paragraphs": [
+        "P001"
+      ],
+      "revised_paragraphs": [
+        "P001"
+      ],
+      "baseline_preview": [
+        "IL-6 signaling promotes CD8+ T-cell exhaustion in solid tumors. Here we show that anti-IL-6 treatment increased IFN-γ+ C"
+      ],
+      "revised_preview": [
+        "IL-6 signaling promotes CD8+ T-cell exhaustion in solid tumors. In this single-arm, open-label study, we show that anti-"
+      ]
+    },
+    {
+      "op": "insert",
+      "baseline_paragraphs": [],
+      "revised_paragraphs": [
+        "P003"
+      ],
+      "baseline_preview": [],
+      "revised_preview": [
+        "Prior work on IL-6 signaling and checkpoint blockade resistance has been reported [3]; here we extend those observations"
+      ]
+    },
+    {
+      "op": "replace",
+      "baseline_paragraphs": [
+        "P005"
+      ],
+      "revised_paragraphs": [
+        "P006"
+      ],
+      "baseline_preview": [
+        "Two-sided t tests were used; p < 0.05 was considered significant."
+      ],
+      "revised_preview": [
+        "Two-sided Welch t tests were used for all between-group comparisons; p < 0.05 was considered significant. No multiple-co"
+      ]
+    },
+    {
+      "op": "replace",
+      "baseline_paragraphs": [
+        "P007",
+        "P008",
+        "P009"
+      ],
+      "revised_paragraphs": [
+        "P008",
+        "P009",
+        "P010",
+        "P011"
+      ],
+      "baseline_preview": [
+        "In a cohort of 42 patients, anti-IL-6 treatment increased IFN-γ+ CD8+ T cells from 12.5% to 24.0% (p = 0.03; n = 21 per ",
+        "Our findings demonstrate that IL-6 blockade reverses T-cell exhaustion and suggest this therapy could cure solid tumors.",
+        "Data are available on reasonable request."
+      ],
+      "revised_preview": [
+        "The study protocol was approved by the institutional review board (approval number to be confirmed by the authors). All ",
+        "In a cohort of 42 patients, anti-IL-6 treatment increased IFN-γ+ CD8+ T cells from 12.5% to 24.0% (p = 0.03; n = 21 per ",
+        "Our findings suggest that IL-6 blockade may improve CD8+ T-cell function. Because the cohort was small (n = 42) and sing",
+        "Data and analysis code will be deposited in a public repository; the repository identifier will be added by the authors "
+      ]
+    },
+    {
+      "op": "insert",
+      "baseline_paragraphs": [],
+      "revised_paragraphs": [
+        "P014"
+      ],
+      "baseline_preview": [],
+      "revised_preview": [
+        "[3] Clinical Cancer Research (2020) study on IL-6 signaling and checkpoint blockade (full citation details to be confirm"
+      ]
+    }
+  ],
+  "stats": {
+    "edits_total": 9,
+    "edits_applied": 9,
+    "edits_failed": 0,
+    "revised_paragraphs": 14,
+    "diff_blocks": 5,
+    "anchors_verified": 9,
+    "anchors_unverified": []
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "case_id": "SYNTH-REVISION-01",
+  "task_instruction": "Revise the designated baseline manuscript in response to the supplied reviewer-comment summary and produce a point-by-point response letter, change locations, evidence register and version ledger.",
+  "output_contract": {
+    "case_id": "keep as supplied",
+    "deliverable": "editable revised manuscript / structured output",
+    "preserved_facts": "numbers, conditions, terms and sources must not change without justification",
+    "evidence_map": "key claims mapped to source locations",
+    "change_log": "edit actions, reasons, human-confirmation items and open issues"
+  },
+  "source": {
+    "title": "Synthetic revision exercise (not an evaluation case)",
+    "doi": null
+  }
+}

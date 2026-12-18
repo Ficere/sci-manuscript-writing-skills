@@ -1,0 +1,16 @@
+{
+  "_comment": "Copy to /app/work/edits.json. Every edit: unique id, op, exact baseline find/target, replace, comment_ids, sub_requirement_ids, reason. See reference/edit_manifest.md.",
+  "summary": "one-line summary of this revision round",
+  "edits": [
+    {"id": "E01", "op": "replace", "find": "exact baseline sentence substring", "replace": "revised text",
+     "comment_ids": ["C1"], "sub_requirement_ids": ["C1.1"], "reason": "why", "evidence_ids": []},
+    {"id": "E02", "op": "replace_in_paragraph", "target": "P001", "find": "exact substring inside P001",
+     "replace": "revised substring", "comment_ids": ["C2"], "sub_requirement_ids": ["C2.1"], "reason": "why"},
+    {"id": "E03", "op": "rewrite_paragraph", "target": "P005", "replace": "full new paragraph text",
+     "comment_ids": ["C2"], "sub_requirement_ids": ["C2.2"], "reason": "why"},
+    {"id": "E04", "op": "insert_after_paragraph", "target": "P002", "replace": "new paragraph",
+     "comment_ids": ["C4"], "sub_requirement_ids": ["C4.1"], "reason": "why"},
+    {"id": "E05", "op": "insert_after_section", "section": "methods", "heading": "Ethics statement",
+     "replace": "new section body", "comment_ids": ["C3"], "sub_requirement_ids": ["C3.1"], "reason": "why"}
+  ]
+}
