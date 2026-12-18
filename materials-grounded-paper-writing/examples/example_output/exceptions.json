@@ -1,0 +1,12 @@
+{
+  "case_id": "SYN-WRITE-001",
+  "exceptions": [
+    {
+      "code": "GAPS_DECLARED",
+      "severity": "info",
+      "message": "1 item(s) require author confirmation / were missing from materials",
+      "detail": "Sample-size justification",
+      "action": ""
+    }
+  ]
+}

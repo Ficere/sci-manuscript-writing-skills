@@ -1,0 +1,10 @@
+{
+  "case_id": "SYN-WRITE-001",
+  "gaps": [
+    {
+      "item": "Sample-size justification",
+      "reason": "The provided materials do not report a power analysis or sample-size justification.",
+      "needs_author_input": true
+    }
+  ]
+}

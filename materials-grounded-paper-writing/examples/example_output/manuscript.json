@@ -1,0 +1,924 @@
+{
+  "case_id": "SYN-WRITE-001",
+  "title": "Sleep Duration and Recall Accuracy in a Randomized Crossover Study",
+  "citation_style": "numeric",
+  "sections": [
+    {
+      "heading": "Abstract",
+      "role": "abstract",
+      "roles": [
+        "abstract"
+      ],
+      "paragraphs": [
+        {
+          "index": 1,
+          "raw_text": "Sleep is thought to support memory consolidation. We examined whether sleep duration is associated with recall accuracy in 48 healthy adults in a randomized crossover study over 8 weeks. Recall accuracy was 0.82 after a full night of sleep and 0.71 after restricted sleep (p = 0.003) [@R1]. These findings suggest that a full night of sleep is associated with higher recall accuracy in this sample.",
+          "rendered_text": "Sleep is thought to support memory consolidation. We examined whether sleep duration is associated with recall accuracy in 48 healthy adults in a randomized crossover study over 8 weeks. Recall accuracy was 0.82 after a full night of sleep and 0.71 after restricted sleep (p = 0.003) [1]. These findings suggest that a full night of sleep is associated with higher recall accuracy in this sample.",
+          "evidence": [
+            {
+              "ref": "M1",
+              "kind": "paragraph",
+              "locator": "S2 materials/notes.md §Study design ¶1",
+              "source": "materials/notes.md",
+              "excerpt": "We recruited 48 healthy adults from a single university site in a randomized crossover design over 8 weeks."
+            },
+            {
+              "ref": "M5",
+              "kind": "paragraph",
+              "locator": "S2 materials/notes.md §Results ¶1",
+              "source": "materials/notes.md",
+              "excerpt": "Recall accuracy was 0.82 after a full night of sleep and 0.71 after restricted sleep (p = 0.003)."
+            },
+            {
+              "ref": "M3",
+              "kind": "paragraph",
+              "locator": "S2 materials/notes.md §Study design ¶3",
+              "source": "materials/notes.md",
+              "excerpt": "Recall accuracy was the proportion of words correctly recalled."
+            },
+            {
+              "ref": "R1",
+              "kind": "reference",
+              "locator": "S3 materials/references.bib",
+              "citation": "Smith, Alice and Jones, Bob. Sleep and memory consolidation. Nature Neuroscience. 2019. doi:10.1038/s41593-019-0001-2"
+            }
+          ],
+          "claims": [
+            {
+              "text": "Recall accuracy was 0.82 after a full night of sleep and 0.71 after restricted sleep (p = 0.003) [@R1].",
+              "evidence": [
+                {
+                  "ref": "M5",
+                  "kind": "paragraph",
+                  "locator": "S2 materials/notes.md §Results ¶1",
+                  "source": "materials/notes.md",
+                  "excerpt": "Recall accuracy was 0.82 after a full night of sleep and 0.71 after restricted sleep (p = 0.003)."
+                },
+                {
+                  "ref": "R1",
+                  "kind": "reference",
+                  "locator": "S3 materials/references.bib",
+                  "citation": "Smith, Alice and Jones, Bob. Sleep and memory consolidation. Nature Neuroscience. 2019. doi:10.1038/s41593-019-0001-2"
+                },
+                {
+                  "ref": "T1",
+                  "kind": "table",
+                  "locator": "S1 materials/data.csv (2 rows)",
+                  "source": "materials/data.csv",
+                  "excerpt": "data: condition, mean, se (2 rows)"
+                }
+              ],
+              "citations": [
+                "R1"
+              ],
+              "numbers": [
+                "0.82",
+                "0.71",
+                "0.003"
+              ]
+            }
+          ],
+          "citations": [
+            "R1"
+          ]
+        }
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "heading": "Introduction",
+      "role": "introduction",
+      "roles": [
+        "introduction"
+      ],
+      "paragraphs": [
+        {
+          "index": 1,
+          "raw_text": "Sleep is thought to support memory consolidation [@R1]. Prior work has examined cue reactivity in memory [@R2], and recall accuracy has been measured in sleep studies [@R3].",
+          "rendered_text": "Sleep is thought to support memory consolidation [1]. Prior work has examined cue reactivity in memory [2], and recall accuracy has been measured in sleep studies [3].",
+          "evidence": [
+            {
+              "ref": "M7",
+              "kind": "paragraph",
+              "locator": "S2 materials/notes.md §Results ¶3",
+              "source": "materials/notes.md",
+              "excerpt": "Fig. 1: Recall accuracy (mean proportion correct) after a full night of sleep and after restricted sleep."
+            },
+            {
+              "ref": "R1",
+              "kind": "reference",
+              "locator": "S3 materials/references.bib",
+              "citation": "Smith, Alice and Jones, Bob. Sleep and memory consolidation. Nature Neuroscience. 2019. doi:10.1038/s41593-019-0001-2"
+            },
+            {
+              "ref": "R2",
+              "kind": "reference",
+              "locator": "S3 materials/references.bib",
+              "citation": "Jones, Bob. Cue reactivity in memory. Cell Reports. 2021. doi:10.1016/j.celrep.2021.000001"
+            },
+            {
+              "ref": "R3",
+              "kind": "reference",
+              "locator": "S3 materials/references.bib",
+              "citation": "Lee, Carol. Recall accuracy measurement in sleep studies. Journal of Sleep Research. 2020. doi:10.1111/jsr.2020.0002"
+            }
+          ],
+          "claims": [
+            {
+              "text": "Sleep is thought to support memory consolidation [@R1].",
+              "evidence": [
+                {
+                  "ref": "R1",
+                  "kind": "reference",
+                  "locator": "S3 materials/references.bib",
+                  "citation": "Smith, Alice and Jones, Bob. Sleep and memory consolidation. Nature Neuroscience. 2019. doi:10.1038/s41593-019-0001-2"
+                }
+              ],
+              "citations": [
+                "R1"
+              ],
+              "numbers": []
+            }
+          ],
+          "citations": [
+            "R1",
+            "R2",
+            "R3"
+          ]
+        },
+        {
+          "index": 2,
+          "raw_text": "We examined whether sleep duration is associated with recall accuracy in healthy adults.",
+          "rendered_text": "We examined whether sleep duration is associated with recall accuracy in healthy adults.",
+          "evidence": [
+            {
+              "ref": "M1",
+              "kind": "paragraph",
+              "locator": "S2 materials/notes.md §Study design ¶1",
+              "source": "materials/notes.md",
+              "excerpt": "We recruited 48 healthy adults from a single university site in a randomized crossover design over 8 weeks."
+            },
+            {
+              "ref": "M3",
+              "kind": "paragraph",
+              "locator": "S2 materials/notes.md §Study design ¶3",
+              "source": "materials/notes.md",
+              "excerpt": "Recall accuracy was the proportion of words correctly recalled."
+            }
+          ],
+          "claims": [],
+          "citations": []
+        }
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "heading": "Methods",
+      "role": "methods",
+      "roles": [
+        "methods"
+      ],
+      "paragraphs": [
+        {
+          "index": 1,
+          "raw_text": "We recruited 48 healthy adults from a single university site in a randomized crossover design over 8 weeks. Each participant completed a full night of sleep and a night of restricted sleep, and recall accuracy was the proportion of words correctly recalled.",
+          "rendered_text": "We recruited 48 healthy adults from a single university site in a randomized crossover design over 8 weeks. Each participant completed a full night of sleep and a night of restricted sleep, and recall accuracy was the proportion of words correctly recalled.",
+          "evidence": [
+            {
+              "ref": "M1",
+              "kind": "paragraph",
+              "locator": "S2 materials/notes.md §Study design ¶1",
+              "source": "materials/notes.md",
+              "excerpt": "We recruited 48 healthy adults from a single university site in a randomized crossover design over 8 weeks."
+            },
+            {
+              "ref": "M2",
+              "kind": "paragraph",
+              "locator": "S2 materials/notes.md §Study design ¶2",
+              "source": "materials/notes.md",
+              "excerpt": "Each participant completed two conditions: a full night of sleep and a night of restricted sleep."
+            },
+            {
+              "ref": "M3",
+              "kind": "paragraph",
+              "locator": "S2 materials/notes.md §Study design ¶3",
+              "source": "materials/notes.md",
+              "excerpt": "Recall accuracy was the proportion of words correctly recalled."
+            }
+          ],
+          "claims": [
+            {
+              "text": "We recruited 48 healthy adults from a single university site in a randomized crossover design over 8 weeks.",
+              "evidence": [
+                {
+                  "ref": "M1",
+                  "kind": "paragraph",
+                  "locator": "S2 materials/notes.md §Study design ¶1",
+                  "source": "materials/notes.md",
+                  "excerpt": "We recruited 48 healthy adults from a single university site in a randomized crossover design over 8 weeks."
+                }
+              ],
+              "citations": [],
+              "numbers": [
+                "48",
+                "8"
+              ]
+            }
+          ],
+          "citations": []
+        },
+        {
+          "index": 2,
+          "raw_text": "We used a paired t-test to compare recall accuracy between conditions.",
+          "rendered_text": "We used a paired t-test to compare recall accuracy between conditions.",
+          "evidence": [
+            {
+              "ref": "M4",
+              "kind": "paragraph",
+              "locator": "S2 materials/notes.md §Study design ¶4",
+              "source": "materials/notes.md",
+              "excerpt": "We used a paired t-test to compare recall accuracy between conditions."
+            }
+          ],
+          "claims": [
+            {
+              "text": "We used a paired t-test to compare recall accuracy between conditions.",
+              "evidence": [
+                {
+                  "ref": "M4",
+                  "kind": "paragraph",
+                  "locator": "S2 materials/notes.md §Study design ¶4",
+                  "source": "materials/notes.md",
+                  "excerpt": "We used a paired t-test to compare recall accuracy between conditions."
+                }
+              ],
+              "citations": [],
+              "numbers": []
+            }
+          ],
+          "citations": []
+        }
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "heading": "Results",
+      "role": "results",
+      "roles": [
+        "results"
+      ],
+      "paragraphs": [
+        {
+          "index": 1,
+          "raw_text": "Recall accuracy was 0.82 after a full night of sleep and 0.71 after restricted sleep (p = 0.003; Table 1). The difference between conditions was 0.11.",
+          "rendered_text": "Recall accuracy was 0.82 after a full night of sleep and 0.71 after restricted sleep (p = 0.003; Table 1). The difference between conditions was 0.11.",
+          "evidence": [
+            {
+              "ref": "M5",
+              "kind": "paragraph",
+              "locator": "S2 materials/notes.md §Results ¶1",
+              "source": "materials/notes.md",
+              "excerpt": "Recall accuracy was 0.82 after a full night of sleep and 0.71 after restricted sleep (p = 0.003)."
+            },
+            {
+              "ref": "M6",
+              "kind": "paragraph",
+              "locator": "S2 materials/notes.md §Results ¶2",
+              "source": "materials/notes.md",
+              "excerpt": "The difference between conditions was 0.11."
+            },
+            {
+              "ref": "T1",
+              "kind": "table",
+              "locator": "S1 materials/data.csv (2 rows)",
+              "source": "materials/data.csv",
+              "excerpt": "data: condition, mean, se (2 rows)"
+            }
+          ],
+          "claims": [
+            {
+              "text": "Recall accuracy was 0.82 after a full night of sleep and 0.71 after restricted sleep (p = 0.003; Table 1).",
+              "evidence": [
+                {
+                  "ref": "M5",
+                  "kind": "paragraph",
+                  "locator": "S2 materials/notes.md §Results ¶1",
+                  "source": "materials/notes.md",
+                  "excerpt": "Recall accuracy was 0.82 after a full night of sleep and 0.71 after restricted sleep (p = 0.003)."
+                },
+                {
+                  "ref": "T1",
+                  "kind": "table",
+                  "locator": "S1 materials/data.csv (2 rows)",
+                  "source": "materials/data.csv",
+                  "excerpt": "data: condition, mean, se (2 rows)"
+                }
+              ],
+              "citations": [],
+              "numbers": [
+                "0.82",
+                "0.71",
+                "0.003"
+              ]
+            },
+            {
+              "text": "The difference between conditions was 0.11.",
+              "evidence": [
+                {
+                  "ref": "M6",
+                  "kind": "paragraph",
+                  "locator": "S2 materials/notes.md §Results ¶2",
+                  "source": "materials/notes.md",
+                  "excerpt": "The difference between conditions was 0.11."
+                }
+              ],
+              "citations": [],
+              "numbers": [
+                "0.11"
+              ]
+            }
+          ],
+          "citations": []
+        },
+        {
+          "index": 2,
+          "raw_text": "Recall accuracy by condition is summarized in Fig. 1 and Table 1.",
+          "rendered_text": "Recall accuracy by condition is summarized in Fig. 1 and Table 1.",
+          "evidence": [
+            {
+              "ref": "M7",
+              "kind": "paragraph",
+              "locator": "S2 materials/notes.md §Results ¶3",
+              "source": "materials/notes.md",
+              "excerpt": "Fig. 1: Recall accuracy (mean proportion correct) after a full night of sleep and after restricted sleep."
+            },
+            {
+              "ref": "T1",
+              "kind": "table",
+              "locator": "S1 materials/data.csv (2 rows)",
+              "source": "materials/data.csv",
+              "excerpt": "data: condition, mean, se (2 rows)"
+            }
+          ],
+          "claims": [],
+          "citations": []
+        }
+      ],
+      "figures": [
+        "Fig. 1"
+      ],
+      "tables": [
+        "Table 1"
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "role": "discussion",
+      "roles": [
+        "discussion"
+      ],
+      "paragraphs": [
+        {
+          "index": 1,
+          "raw_text": "In this sample, a full night of sleep was associated with higher recall accuracy than restricted sleep, consistent with prior work on sleep and memory consolidation [@R1]. The observed difference of 0.11 is consistent with the reported group means.",
+          "rendered_text": "In this sample, a full night of sleep was associated with higher recall accuracy than restricted sleep, consistent with prior work on sleep and memory consolidation [1]. The observed difference of 0.11 is consistent with the reported group means.",
+          "evidence": [
+            {
+              "ref": "M5",
+              "kind": "paragraph",
+              "locator": "S2 materials/notes.md §Results ¶1",
+              "source": "materials/notes.md",
+              "excerpt": "Recall accuracy was 0.82 after a full night of sleep and 0.71 after restricted sleep (p = 0.003)."
+            },
+            {
+              "ref": "M6",
+              "kind": "paragraph",
+              "locator": "S2 materials/notes.md §Results ¶2",
+              "source": "materials/notes.md",
+              "excerpt": "The difference between conditions was 0.11."
+            },
+            {
+              "ref": "R1",
+              "kind": "reference",
+              "locator": "S3 materials/references.bib",
+              "citation": "Smith, Alice and Jones, Bob. Sleep and memory consolidation. Nature Neuroscience. 2019. doi:10.1038/s41593-019-0001-2"
+            }
+          ],
+          "claims": [
+            {
+              "text": "In this sample, a full night of sleep was associated with higher recall accuracy than restricted sleep, consistent with prior work on sleep and memory consolidation [@R1].",
+              "evidence": [
+                {
+                  "ref": "M5",
+                  "kind": "paragraph",
+                  "locator": "S2 materials/notes.md §Results ¶1",
+                  "source": "materials/notes.md",
+                  "excerpt": "Recall accuracy was 0.82 after a full night of sleep and 0.71 after restricted sleep (p = 0.003)."
+                },
+                {
+                  "ref": "R1",
+                  "kind": "reference",
+                  "locator": "S3 materials/references.bib",
+                  "citation": "Smith, Alice and Jones, Bob. Sleep and memory consolidation. Nature Neuroscience. 2019. doi:10.1038/s41593-019-0001-2"
+                }
+              ],
+              "citations": [
+                "R1"
+              ],
+              "numbers": [
+                "0.82",
+                "0.71"
+              ]
+            }
+          ],
+          "citations": [
+            "R1"
+          ]
+        },
+        {
+          "index": 2,
+          "raw_text": "The sample was small and came from a single site, and sleep was self-reported; sleep architecture was not measured. The 8-week follow-up may not capture long-term retention.",
+          "rendered_text": "The sample was small and came from a single site, and sleep was self-reported; sleep architecture was not measured. The 8-week follow-up may not capture long-term retention.",
+          "evidence": [
+            {
+              "ref": "M8",
+              "kind": "paragraph",
+              "locator": "S2 materials/notes.md §Limitations ¶1",
+              "source": "materials/notes.md",
+              "excerpt": "The sample was small and came from a single site."
+            },
+            {
+              "ref": "M9",
+              "kind": "paragraph",
+              "locator": "S2 materials/notes.md §Limitations ¶2",
+              "source": "materials/notes.md",
+              "excerpt": "Sleep was self-reported and sleep architecture was not measured."
+            },
+            {
+              "ref": "M10",
+              "kind": "paragraph",
+              "locator": "S2 materials/notes.md §Limitations ¶3",
+              "source": "materials/notes.md",
+              "excerpt": "The 8-week follow-up may not reflect long-term retention."
+            }
+          ],
+          "claims": [
+            {
+              "text": "The sample was small and came from a single site, and sleep was self-reported; sleep architecture was not measured.",
+              "evidence": [
+                {
+                  "ref": "M8",
+                  "kind": "paragraph",
+                  "locator": "S2 materials/notes.md §Limitations ¶1",
+                  "source": "materials/notes.md",
+                  "excerpt": "The sample was small and came from a single site."
+                },
+                {
+                  "ref": "M9",
+                  "kind": "paragraph",
+                  "locator": "S2 materials/notes.md §Limitations ¶2",
+                  "source": "materials/notes.md",
+                  "excerpt": "Sleep was self-reported and sleep architecture was not measured."
+                }
+              ],
+              "citations": [],
+              "numbers": []
+            },
+            {
+              "text": "The 8-week follow-up may not capture long-term retention.",
+              "evidence": [
+                {
+                  "ref": "M10",
+                  "kind": "paragraph",
+                  "locator": "S2 materials/notes.md §Limitations ¶3",
+                  "source": "materials/notes.md",
+                  "excerpt": "The 8-week follow-up may not reflect long-term retention."
+                }
+              ],
+              "citations": [],
+              "numbers": [
+                "8"
+              ]
+            }
+          ],
+          "citations": []
+        }
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "heading": "Conclusion",
+      "role": "conclusion",
+      "roles": [
+        "conclusion"
+      ],
+      "paragraphs": [
+        {
+          "index": 1,
+          "raw_text": "In this sample, a full night of sleep was associated with higher recall accuracy than restricted sleep. The findings should be generalized cautiously because of the small single-site sample and the 8-week follow-up.",
+          "rendered_text": "In this sample, a full night of sleep was associated with higher recall accuracy than restricted sleep. The findings should be generalized cautiously because of the small single-site sample and the 8-week follow-up.",
+          "evidence": [
+            {
+              "ref": "M5",
+              "kind": "paragraph",
+              "locator": "S2 materials/notes.md §Results ¶1",
+              "source": "materials/notes.md",
+              "excerpt": "Recall accuracy was 0.82 after a full night of sleep and 0.71 after restricted sleep (p = 0.003)."
+            },
+            {
+              "ref": "M8",
+              "kind": "paragraph",
+              "locator": "S2 materials/notes.md §Limitations ¶1",
+              "source": "materials/notes.md",
+              "excerpt": "The sample was small and came from a single site."
+            },
+            {
+              "ref": "M10",
+              "kind": "paragraph",
+              "locator": "S2 materials/notes.md §Limitations ¶3",
+              "source": "materials/notes.md",
+              "excerpt": "The 8-week follow-up may not reflect long-term retention."
+            }
+          ],
+          "claims": [
+            {
+              "text": "In this sample, a full night of sleep was associated with higher recall accuracy than restricted sleep.",
+              "evidence": [
+                {
+                  "ref": "M5",
+                  "kind": "paragraph",
+                  "locator": "S2 materials/notes.md §Results ¶1",
+                  "source": "materials/notes.md",
+                  "excerpt": "Recall accuracy was 0.82 after a full night of sleep and 0.71 after restricted sleep (p = 0.003)."
+                }
+              ],
+              "citations": [],
+              "numbers": [
+                "0.82",
+                "0.71"
+              ]
+            }
+          ],
+          "citations": []
+        }
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "heading": "Data Availability",
+      "role": "data_availability",
+      "roles": [
+        "data_availability"
+      ],
+      "paragraphs": [
+        {
+          "index": 1,
+          "raw_text": "Data and analysis code are available from the corresponding author on reasonable request.",
+          "rendered_text": "Data and analysis code are available from the corresponding author on reasonable request.",
+          "evidence": [
+            {
+              "ref": "M11",
+              "kind": "paragraph",
+              "locator": "S2 materials/notes.md §Data availability ¶1",
+              "source": "materials/notes.md",
+              "excerpt": "Data and analysis code are available from the corresponding author on reasonable request."
+            }
+          ],
+          "claims": [
+            {
+              "text": "Data and analysis code are available from the corresponding author on reasonable request.",
+              "evidence": [
+                {
+                  "ref": "M11",
+                  "kind": "paragraph",
+                  "locator": "S2 materials/notes.md §Data availability ¶1",
+                  "source": "materials/notes.md",
+                  "excerpt": "Data and analysis code are available from the corresponding author on reasonable request."
+                }
+              ],
+              "citations": [],
+              "numbers": []
+            }
+          ],
+          "citations": []
+        }
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "heading": "Funding",
+      "role": "funding",
+      "roles": [
+        "funding"
+      ],
+      "paragraphs": [
+        {
+          "index": 1,
+          "raw_text": "This work was supported by internal university funds (grant no. 2024-118).",
+          "rendered_text": "This work was supported by internal university funds (grant no. 2024-118).",
+          "evidence": [
+            {
+              "ref": "M12",
+              "kind": "paragraph",
+              "locator": "S2 materials/notes.md §Funding ¶1",
+              "source": "materials/notes.md",
+              "excerpt": "This work was supported by internal university funds (grant no. 2024-118)."
+            }
+          ],
+          "claims": [
+            {
+              "text": "This work was supported by internal university funds (grant no. 2024-118).",
+              "evidence": [
+                {
+                  "ref": "M12",
+                  "kind": "paragraph",
+                  "locator": "S2 materials/notes.md §Funding ¶1",
+                  "source": "materials/notes.md",
+                  "excerpt": "This work was supported by internal university funds (grant no. 2024-118)."
+                }
+              ],
+              "citations": [],
+              "numbers": [
+                "2024",
+                "118"
+              ]
+            }
+          ],
+          "citations": []
+        }
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "heading": "Conflicts of Interest",
+      "role": "conflicts",
+      "roles": [
+        "conflicts"
+      ],
+      "paragraphs": [
+        {
+          "index": 1,
+          "raw_text": "The authors declare no competing interests.",
+          "rendered_text": "The authors declare no competing interests.",
+          "evidence": [
+            {
+              "ref": "M13",
+              "kind": "paragraph",
+              "locator": "S2 materials/notes.md §Conflicts of interest ¶1",
+              "source": "materials/notes.md",
+              "excerpt": "The authors declare no competing interests."
+            }
+          ],
+          "claims": [
+            {
+              "text": "The authors declare no competing interests.",
+              "evidence": [
+                {
+                  "ref": "M13",
+                  "kind": "paragraph",
+                  "locator": "S2 materials/notes.md §Conflicts of interest ¶1",
+                  "source": "materials/notes.md",
+                  "excerpt": "The authors declare no competing interests."
+                }
+              ],
+              "citations": [],
+              "numbers": []
+            }
+          ],
+          "citations": []
+        }
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "heading": "Author Contributions",
+      "role": "author_contributions",
+      "roles": [
+        "author_contributions"
+      ],
+      "paragraphs": [
+        {
+          "index": 1,
+          "raw_text": "A.S. designed the study, collected data and wrote the manuscript. B.J. analysed the data and revised the manuscript.",
+          "rendered_text": "A.S. designed the study, collected data and wrote the manuscript. B.J. analysed the data and revised the manuscript.",
+          "evidence": [
+            {
+              "ref": "M14",
+              "kind": "paragraph",
+              "locator": "S2 materials/notes.md §Author contributions ¶1",
+              "source": "materials/notes.md",
+              "excerpt": "A.S. designed the study, collected data and wrote the manuscript."
+            }
+          ],
+          "claims": [
+            {
+              "text": "A.S. designed the study, collected data and wrote the manuscript.",
+              "evidence": [
+                {
+                  "ref": "M14",
+                  "kind": "paragraph",
+                  "locator": "S2 materials/notes.md §Author contributions ¶1",
+                  "source": "materials/notes.md",
+                  "excerpt": "A.S. designed the study, collected data and wrote the manuscript."
+                }
+              ],
+              "citations": [],
+              "numbers": []
+            }
+          ],
+          "citations": []
+        }
+      ],
+      "figures": [],
+      "tables": []
+    }
+  ],
+  "figures": [
+    {
+      "label": "Fig. 1",
+      "caption": "Recall accuracy (mean proportion correct) after a full night of sleep and after restricted sleep.",
+      "source": [
+        {
+          "ref": "M7",
+          "kind": "paragraph",
+          "locator": "S2 materials/notes.md §Results ¶3",
+          "source": "materials/notes.md",
+          "excerpt": "Fig. 1: Recall accuracy (mean proportion correct) after a full night of sleep and after restricted sleep."
+        },
+        {
+          "ref": "T1",
+          "kind": "table",
+          "locator": "S1 materials/data.csv (2 rows)",
+          "source": "materials/data.csv",
+          "excerpt": "data: condition, mean, se (2 rows)"
+        },
+        {
+          "ref": "Fig. 1",
+          "kind": "quote",
+          "excerpt": "Fig. 1"
+        }
+      ],
+      "image": "figures/Fig_1.png",
+      "material_figure": "IMG1"
+    }
+  ],
+  "tables": [
+    {
+      "label": "Table 1",
+      "caption": "Recall accuracy by condition.",
+      "source": [
+        {
+          "ref": "T1",
+          "kind": "table",
+          "locator": "S1 materials/data.csv (2 rows)",
+          "source": "materials/data.csv",
+          "excerpt": "data: condition, mean, se (2 rows)"
+        }
+      ],
+      "from_table": "T1",
+      "rows": 2
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "key": "smith2019",
+      "citation": "Smith, Alice and Jones, Bob. Sleep and memory consolidation. Nature Neuroscience. 2019. doi:10.1038/s41593-019-0001-2",
+      "year": "2019",
+      "doi": "10.1038/s41593-019-0001-2",
+      "used_in": [
+        "§Abstract ¶1",
+        "§Abstract ¶1",
+        "§Abstract ¶1",
+        "§Introduction ¶1",
+        "§Introduction ¶1",
+        "§Introduction ¶1",
+        "§Discussion ¶1",
+        "§Discussion ¶1",
+        "§Discussion ¶1"
+      ],
+      "number": 1
+    },
+    {
+      "id": "R2",
+      "key": "jones2021",
+      "citation": "Jones, Bob. Cue reactivity in memory. Cell Reports. 2021. doi:10.1016/j.celrep.2021.000001",
+      "year": "2021",
+      "doi": "10.1016/j.celrep.2021.000001",
+      "used_in": [
+        "§Introduction ¶1",
+        "§Introduction ¶1"
+      ],
+      "number": 2
+    },
+    {
+      "id": "R3",
+      "key": "lee2020",
+      "citation": "Lee, Carol. Recall accuracy measurement in sleep studies. Journal of Sleep Research. 2020. doi:10.1111/jsr.2020.0002",
+      "year": "2020",
+      "doi": "10.1111/jsr.2020.0002",
+      "used_in": [
+        "§Introduction ¶1",
+        "§Introduction ¶1"
+      ],
+      "number": 3
+    }
+  ],
+  "gaps": [
+    {
+      "item": "Sample-size justification",
+      "reason": "The provided materials do not report a power analysis or sample-size justification.",
+      "needs_author_input": true
+    }
+  ],
+  "stats": {
+    "body_words": 310,
+    "abstract_words": 68,
+    "sections": [
+      {
+        "heading": "Abstract",
+        "roles": [
+          "abstract"
+        ],
+        "words": 68
+      },
+      {
+        "heading": "Introduction",
+        "roles": [
+          "introduction"
+        ],
+        "words": 40
+      },
+      {
+        "heading": "Methods",
+        "roles": [
+          "methods"
+        ],
+        "words": 54
+      },
+      {
+        "heading": "Results",
+        "roles": [
+          "results"
+        ],
+        "words": 41
+      },
+      {
+        "heading": "Discussion",
+        "roles": [
+          "discussion"
+        ],
+        "words": 71
+      },
+      {
+        "heading": "Conclusion",
+        "roles": [
+          "conclusion"
+        ],
+        "words": 36
+      },
+      {
+        "heading": "Data Availability",
+        "roles": [
+          "data_availability"
+        ],
+        "words": 13
+      },
+      {
+        "heading": "Funding",
+        "roles": [
+          "funding"
+        ],
+        "words": 12
+      },
+      {
+        "heading": "Conflicts of Interest",
+        "roles": [
+          "conflicts"
+        ],
+        "words": 6
+      },
+      {
+        "heading": "Author Contributions",
+        "roles": [
+          "author_contributions"
+        ],
+        "words": 20
+      }
+    ],
+    "citations_used": [
+      "R1",
+      "R2",
+      "R3"
+    ]
+  },
+  "status": "ok"
+}

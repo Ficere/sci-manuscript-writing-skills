@@ -1,0 +1,101 @@
+{
+  "case_id": "SYN-WRITE-001",
+  "checks": [
+    {
+      "id": "V01_draft",
+      "check": "draft.json present with title and sections",
+      "status": "pass",
+      "detail": "10 sections"
+    },
+    {
+      "id": "V02_case_id",
+      "check": "draft.case_id matches the input",
+      "status": "pass",
+      "detail": "SYN-WRITE-001"
+    },
+    {
+      "id": "V03_title_placeholders",
+      "check": "title present and no placeholder text anywhere",
+      "status": "pass",
+      "detail": "Sleep Duration and Recall Accuracy in a Randomized Crossover Study"
+    },
+    {
+      "id": "V04_required_sections",
+      "check": "all required sections present",
+      "status": "pass",
+      "detail": "abstract:1, author_contributions:1, conclusion:1, conflicts:1, data_availability:1, discussion:1, funding:1, introduction:1, methods:1, results:1"
+    },
+    {
+      "id": "V05_section_order",
+      "check": "core sections follow a logical narrative order",
+      "status": "pass",
+      "detail": "abstract > introduction > methods > results > discussion > conclusion"
+    },
+    {
+      "id": "V06_paragraph_evidence",
+      "check": "every body paragraph maps to at least one material locator",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "V07_evidence_ids",
+      "check": "every evidence ref resolves to a material paragraph/table/fact/reference/quote",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "V08_claims",
+      "check": "claims are verbatim, carry resolvable evidence and existing citations",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "V09_citations",
+      "check": "every citation exists in the provided reference registry; no new DOI",
+      "status": "pass",
+      "detail": "3 citation key(s) used"
+    },
+    {
+      "id": "V10_reference_registry",
+      "check": "reference registry exists for the cited literature",
+      "status": "pass",
+      "detail": "3 entries"
+    },
+    {
+      "id": "V11_numbers",
+      "check": "every number in the manuscript traces to a material fact",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "V12_figures_tables",
+      "check": "figures/tables are labelled, captioned, sourced and referenced consistently",
+      "status": "pass",
+      "detail": "1 figure(s), 1 table(s)"
+    },
+    {
+      "id": "V13_consistency",
+      "check": "abstract/conclusion numbers agree with Methods/Results",
+      "status": "pass",
+      "detail": "abstract=5 numbers, results/methods=6"
+    },
+    {
+      "id": "V14_word_limit",
+      "check": "manuscript and abstract respect the word limits",
+      "status": "pass",
+      "detail": "body=310/600, abstract=68/200"
+    },
+    {
+      "id": "V15_gaps",
+      "check": "missing information is explicitly recorded in draft.gaps",
+      "status": "pass",
+      "detail": "1 gap(s)"
+    },
+    {
+      "id": "V16_language",
+      "check": "output language matches the task",
+      "status": "pass",
+      "detail": "en"
+    }
+  ]
+}

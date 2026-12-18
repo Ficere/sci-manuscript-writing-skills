@@ -1,0 +1,366 @@
+{
+  "case_id": "SYN-WRITE-001",
+  "title": "Sleep Duration and Recall Accuracy in a Randomized Crossover Study",
+  "language": "en",
+  "sections": [
+    {
+      "heading": "Abstract",
+      "role": "abstract",
+      "paragraphs": [
+        {
+          "text": "Sleep is thought to support memory consolidation. We examined whether sleep duration is associated with recall accuracy in 48 healthy adults in a randomized crossover study over 8 weeks. Recall accuracy was 0.82 after a full night of sleep and 0.71 after restricted sleep (p = 0.003) [@R1]. These findings suggest that a full night of sleep is associated with higher recall accuracy in this sample.",
+          "evidence": [
+            "M1",
+            "M5",
+            "M3",
+            "R1"
+          ],
+          "claims": [
+            {
+              "text": "Recall accuracy was 0.82 after a full night of sleep and 0.71 after restricted sleep (p = 0.003) [@R1].",
+              "evidence": [
+                "M5",
+                "R1",
+                "T1"
+              ],
+              "citations": [
+                "R1"
+              ],
+              "numbers": [
+                "0.82",
+                "0.71",
+                "0.003"
+              ]
+            }
+          ],
+          "citations": [
+            "R1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Introduction",
+      "role": "introduction",
+      "paragraphs": [
+        {
+          "text": "Sleep is thought to support memory consolidation [@R1]. Prior work has examined cue reactivity in memory [@R2], and recall accuracy has been measured in sleep studies [@R3].",
+          "evidence": [
+            "M7",
+            "R1",
+            "R2",
+            "R3"
+          ],
+          "claims": [
+            {
+              "text": "Sleep is thought to support memory consolidation [@R1].",
+              "evidence": [
+                "R1"
+              ],
+              "citations": [
+                "R1"
+              ]
+            }
+          ],
+          "citations": [
+            "R1",
+            "R2",
+            "R3"
+          ]
+        },
+        {
+          "text": "We examined whether sleep duration is associated with recall accuracy in healthy adults.",
+          "evidence": [
+            "M1",
+            "M3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Methods",
+      "role": "methods",
+      "paragraphs": [
+        {
+          "text": "We recruited 48 healthy adults from a single university site in a randomized crossover design over 8 weeks. Each participant completed a full night of sleep and a night of restricted sleep, and recall accuracy was the proportion of words correctly recalled.",
+          "evidence": [
+            "M1",
+            "M2",
+            "M3"
+          ],
+          "claims": [
+            {
+              "text": "We recruited 48 healthy adults from a single university site in a randomized crossover design over 8 weeks.",
+              "evidence": [
+                "M1"
+              ],
+              "numbers": [
+                "48",
+                "8"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "We used a paired t-test to compare recall accuracy between conditions.",
+          "evidence": [
+            "M4"
+          ],
+          "claims": [
+            {
+              "text": "We used a paired t-test to compare recall accuracy between conditions.",
+              "evidence": [
+                "M4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Results",
+      "role": "results",
+      "paragraphs": [
+        {
+          "text": "Recall accuracy was 0.82 after a full night of sleep and 0.71 after restricted sleep (p = 0.003; Table 1). The difference between conditions was 0.11.",
+          "evidence": [
+            "M5",
+            "M6",
+            "T1"
+          ],
+          "claims": [
+            {
+              "text": "Recall accuracy was 0.82 after a full night of sleep and 0.71 after restricted sleep (p = 0.003; Table 1).",
+              "evidence": [
+                "M5",
+                "T1"
+              ],
+              "numbers": [
+                "0.82",
+                "0.71",
+                "0.003"
+              ]
+            },
+            {
+              "text": "The difference between conditions was 0.11.",
+              "evidence": [
+                "M6"
+              ],
+              "numbers": [
+                "0.11"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Recall accuracy by condition is summarized in Fig. 1 and Table 1.",
+          "evidence": [
+            "M7",
+            "T1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Discussion",
+      "role": "discussion",
+      "paragraphs": [
+        {
+          "text": "In this sample, a full night of sleep was associated with higher recall accuracy than restricted sleep, consistent with prior work on sleep and memory consolidation [@R1]. The observed difference of 0.11 is consistent with the reported group means.",
+          "evidence": [
+            "M5",
+            "M6",
+            "R1"
+          ],
+          "claims": [
+            {
+              "text": "In this sample, a full night of sleep was associated with higher recall accuracy than restricted sleep, consistent with prior work on sleep and memory consolidation [@R1].",
+              "evidence": [
+                "M5",
+                "R1"
+              ],
+              "citations": [
+                "R1"
+              ],
+              "numbers": [
+                "0.82",
+                "0.71"
+              ]
+            }
+          ],
+          "citations": [
+            "R1"
+          ]
+        },
+        {
+          "text": "The sample was small and came from a single site, and sleep was self-reported; sleep architecture was not measured. The 8-week follow-up may not capture long-term retention.",
+          "evidence": [
+            "M8",
+            "M9",
+            "M10"
+          ],
+          "claims": [
+            {
+              "text": "The sample was small and came from a single site, and sleep was self-reported; sleep architecture was not measured.",
+              "evidence": [
+                "M8",
+                "M9"
+              ]
+            },
+            {
+              "text": "The 8-week follow-up may not capture long-term retention.",
+              "evidence": [
+                "M10"
+              ],
+              "numbers": [
+                "8"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Conclusion",
+      "role": "conclusion",
+      "paragraphs": [
+        {
+          "text": "In this sample, a full night of sleep was associated with higher recall accuracy than restricted sleep. The findings should be generalized cautiously because of the small single-site sample and the 8-week follow-up.",
+          "evidence": [
+            "M5",
+            "M8",
+            "M10"
+          ],
+          "claims": [
+            {
+              "text": "In this sample, a full night of sleep was associated with higher recall accuracy than restricted sleep.",
+              "evidence": [
+                "M5"
+              ],
+              "numbers": [
+                "0.82",
+                "0.71"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Data Availability",
+      "role": "data_availability",
+      "paragraphs": [
+        {
+          "text": "Data and analysis code are available from the corresponding author on reasonable request.",
+          "evidence": [
+            "M11"
+          ],
+          "claims": [
+            {
+              "text": "Data and analysis code are available from the corresponding author on reasonable request.",
+              "evidence": [
+                "M11"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Funding",
+      "role": "funding",
+      "paragraphs": [
+        {
+          "text": "This work was supported by internal university funds (grant no. 2024-118).",
+          "evidence": [
+            "M12"
+          ],
+          "claims": [
+            {
+              "text": "This work was supported by internal university funds (grant no. 2024-118).",
+              "evidence": [
+                "M12"
+              ],
+              "numbers": [
+                "2024",
+                "118"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Conflicts of Interest",
+      "role": "conflicts",
+      "paragraphs": [
+        {
+          "text": "The authors declare no competing interests.",
+          "evidence": [
+            "M13"
+          ],
+          "claims": [
+            {
+              "text": "The authors declare no competing interests.",
+              "evidence": [
+                "M13"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Author Contributions",
+      "role": "author_contributions",
+      "paragraphs": [
+        {
+          "text": "A.S. designed the study, collected data and wrote the manuscript. B.J. analysed the data and revised the manuscript.",
+          "evidence": [
+            "M14"
+          ],
+          "claims": [
+            {
+              "text": "A.S. designed the study, collected data and wrote the manuscript.",
+              "evidence": [
+                "M14"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "label": "Fig. 1",
+      "caption": "Recall accuracy (mean proportion correct) after a full night of sleep and after restricted sleep.",
+      "source": [
+        "M7",
+        "T1",
+        "Fig. 1"
+      ],
+      "from_figure": "IMG1"
+    }
+  ],
+  "tables": [
+    {
+      "label": "Table 1",
+      "caption": "Recall accuracy by condition.",
+      "source": [
+        "T1"
+      ],
+      "from_table": "T1"
+    }
+  ],
+  "gaps": [
+    {
+      "item": "Sample-size justification",
+      "reason": "The provided materials do not report a power analysis or sample-size justification.",
+      "needs_author_input": true
+    }
+  ],
+  "meta": {
+    "citation_style": "numeric"
+  }
+}

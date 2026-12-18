@@ -1,0 +1,86 @@
+{
+  "policy": "No number, citation or reference outside the provided materials/reference list. The manuscript reports only values present in materials; missing information is listed as gaps.",
+  "manuscript_sha256": null,
+  "numbers_used": [
+    {
+      "value": "48",
+      "context": "We recruited 48 healthy adults from a single university",
+      "locator": "S2 materials/notes.md §Study design ¶1",
+      "source": "materials/notes.md"
+    },
+    {
+      "value": "8",
+      "context": "e in a randomized crossover design over 8 weeks.",
+      "locator": "S2 materials/notes.md §Study design ¶1",
+      "source": "materials/notes.md"
+    },
+    {
+      "value": "0.82",
+      "context": "data: mean=0.82",
+      "locator": "S1 materials/data.csv (2 rows) [mean]",
+      "source": "materials/data.csv"
+    },
+    {
+      "value": "0.71",
+      "context": "data: mean=0.71",
+      "locator": "S1 materials/data.csv (2 rows) [mean]",
+      "source": "materials/data.csv"
+    },
+    {
+      "value": "0.003",
+      "context": "ep and 0.71 after restricted sleep (p = 0.003).",
+      "locator": "S2 materials/notes.md §Results ¶1",
+      "source": "materials/notes.md"
+    },
+    {
+      "value": "1",
+      "context": "Fig. 1: Recall accuracy (mean proportion corre",
+      "locator": "S2 materials/notes.md §Results ¶3",
+      "source": "materials/notes.md"
+    },
+    {
+      "value": "0.11",
+      "context": "The difference between conditions was 0.11.",
+      "locator": "S2 materials/notes.md §Results ¶2",
+      "source": "materials/notes.md"
+    },
+    {
+      "value": "2024",
+      "context": "by internal university funds (grant no. 2024-118).",
+      "locator": "S2 materials/notes.md §Funding ¶1",
+      "source": "materials/notes.md"
+    },
+    {
+      "value": "118",
+      "context": "ternal university funds (grant no. 2024-118).",
+      "locator": "S2 materials/notes.md §Funding ¶1",
+      "source": "materials/notes.md"
+    }
+  ],
+  "numbers_used_count": 9,
+  "citations_used": [
+    {
+      "id": "R1",
+      "citation": "Smith, Alice and Jones, Bob. Sleep and memory consolidation. Nature Neuroscience. 2019. doi:10.1038/s41593-019-0001-2",
+      "doi": "10.1038/s41593-019-0001-2"
+    },
+    {
+      "id": "R2",
+      "citation": "Jones, Bob. Cue reactivity in memory. Cell Reports. 2021. doi:10.1016/j.celrep.2021.000001",
+      "doi": "10.1016/j.celrep.2021.000001"
+    },
+    {
+      "id": "R3",
+      "citation": "Lee, Carol. Recall accuracy measurement in sleep studies. Journal of Sleep Research. 2020. doi:10.1111/jsr.2020.0002",
+      "doi": "10.1111/jsr.2020.0002"
+    }
+  ],
+  "gaps": [
+    {
+      "item": "Sample-size justification",
+      "reason": "The provided materials do not report a power analysis or sample-size justification.",
+      "needs_author_input": true
+    }
+  ],
+  "no_external_sources": true
+}

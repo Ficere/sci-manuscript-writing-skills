@@ -1,0 +1,84 @@
+{
+  "case_id": "SYN-WRITE-001",
+  "mode": "generated_from_provided_materials",
+  "manuscript_modified": true,
+  "applied_changes": [
+    {
+      "file": "manuscript.md",
+      "action": "rendered from draft.json (sections in draft order; [@R#] markers rendered as numeric citations; figures/tables placed after Results; References generated from the provided registry)"
+    },
+    {
+      "file": "manuscript.docx",
+      "action": "DOCX rendering of the same manuscript"
+    }
+  ],
+  "sections_written": [
+    {
+      "heading": "Abstract",
+      "role": "abstract"
+    },
+    {
+      "heading": "Introduction",
+      "role": "introduction"
+    },
+    {
+      "heading": "Methods",
+      "role": "methods"
+    },
+    {
+      "heading": "Results",
+      "role": "results"
+    },
+    {
+      "heading": "Discussion",
+      "role": "discussion"
+    },
+    {
+      "heading": "Conclusion",
+      "role": "conclusion"
+    },
+    {
+      "heading": "Data Availability",
+      "role": "data_availability"
+    },
+    {
+      "heading": "Funding",
+      "role": "funding"
+    },
+    {
+      "heading": "Conflicts of Interest",
+      "role": "conflicts"
+    },
+    {
+      "heading": "Author Contributions",
+      "role": "author_contributions"
+    }
+  ],
+  "citations_rendered": {
+    "style": "numeric",
+    "cited": [
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "registry_size": 3
+  },
+  "figures_included": [
+    "Fig. 1"
+  ],
+  "tables_included": [
+    "Table 1"
+  ],
+  "gaps": [
+    {
+      "item": "Sample-size justification",
+      "reason": "The provided materials do not report a power analysis or sample-size justification.",
+      "needs_author_input": true
+    }
+  ],
+  "not_done": [
+    "No external literature search; only provided reference entries are cited.",
+    "No new data, experiments or numbers; all values trace to materials.",
+    "No invented funding/ethics/conflict statements; missing items are gaps."
+  ]
+}
