@@ -11,9 +11,10 @@
 - `materials/notes.md`：虚构的睡眠—回忆随机交叉研究笔记（48 人、8 周、0.82 vs 0.71、
   p = 0.003、差值 0.11、限制、数据可用性、基金号 2024-118、利益冲突、作者贡献、Fig. 1 图注）。
 - `materials/data.csv`：condition/mean/se 两行结果表 → `T1`。
-- `materials/references.bib`：3 条 BibTeX（Smith 2019、Jones 2021、Lee 2020，含 DOI）→ `R1–R3`。
 
-`selfcheck.py` 另外在 work/ 生成 `materials/figures/figure1.png`（合成柱状图）。
+`selfcheck.py` 另外在 work/ 生成 `materials/references.bib`（3 条 BibTeX：Smith 2019、Jones 2021、
+Lee 2020，含 DOI → `R1–R3`）与 `materials/figures/figure1.png`（合成柱状图）。示例目录只保留
+允许的文本文件，不包含 `.bib`（其扩展名不在平台允许的 Skill 文本资源白名单内）。
 
 ## example_output/ — 上述合成材料的演示输出
 
