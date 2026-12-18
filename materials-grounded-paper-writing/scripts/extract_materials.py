@@ -12,6 +12,8 @@ import io
 import json
 import re
 import sys
+
+sys.dont_write_bytecode = True
 import zipfile
 from pathlib import Path
 

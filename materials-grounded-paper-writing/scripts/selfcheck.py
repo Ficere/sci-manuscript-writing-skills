@@ -13,9 +13,12 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import shutil
 import subprocess
 import sys
+
+sys.dont_write_bytecode = True
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -33,7 +36,8 @@ def check(cond, name, detail=""):
 
 def run(script, *args, expect=0):
     cmd = [sys.executable, str(HERE / script)] + [str(a) for a in args]
-    p = subprocess.run(cmd, capture_output=True, text=True, timeout=300)
+    p = subprocess.run(cmd, capture_output=True, text=True, timeout=300,
+                       env=dict(os.environ, PYTHONDONTWRITEBYTECODE="1"))
     allowed = (expect,) if isinstance(expect, int) else tuple(expect)
     if p.returncode not in allowed:
         print("CMD FAILED:", " ".join(cmd))
