@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Manuscript export preview — SYNTH-EDIT-01</title>
+<style>
+:root { --ink:#1d2733; --muted:#5b6b7c; --line:#d7dee6; --bg:#f7f9fb; --ann:#eef7ee; --annb:#3d7a4a; }
+* { box-sizing:border-box; }
+body { margin:0; font-family: Georgia, "Times New Roman", "Songti SC", serif; color:var(--ink); line-height:1.6; }
+header { padding:28px 36px; background:#fff; border-bottom:1px solid var(--line); }
+header h1 { margin:0 0 6px; font-size:24px; }
+header p { margin:2px 0; color:var(--muted); font-size:13px; }
+main { max-width:920px; margin:0 auto; padding:28px 24px 60px; }
+section.target { background:#fff; border:1px solid var(--line); border-radius:8px; padding:20px 24px; margin:0 0 22px; }
+section.target h2 { margin:0 0 12px; font-size:18px; }
+.badge { font-size:11px; font-family: ui-monospace, Menlo, monospace; padding:2px 7px; border-radius:10px; background:#e6f2e8; color:#2c5f37; vertical-align:middle; }
+.original h3, .annotation h3 { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:12px 0 6px; font-family: ui-monospace, Menlo, monospace; }
+.original p { margin:0; }
+.annotation { background:var(--ann); border-left:4px solid var(--annb); padding:12px 16px; margin-top:16px; border-radius:4px; }
+.annotation p { margin:6px 0; }
+.evidence { margin:8px 0 4px 18px; padding:0; font-size:13px; }
+.evidence code { font-size:11px; background:#fff; padding:1px 5px; border-radius:3px; }
+.meta { color:var(--muted); font-size:12.5px; }
+footer { max-width:920px; margin:0 auto; padding:0 24px 40px; color:var(--muted); font-size:12px; }
+</style></head><body>
+<header>
+<h1>Manuscript export preview</h1>
+<p>Case <code>SYNTH-EDIT-01</code> · generated 2026-12-18T23:24:02Z</p>
+<p>Original paragraphs are unchanged; editorial annotations are inserted and labelled as not part of the original publication.</p>
+<p>Editable source: revised_manuscript.md · annotations: 3 · version v6 · content sha256 <code>3a5251d1f1c35096</code></p>
+</header>
+<main>
+<section class="target" id="target-SYNTH-P002">
+<h2>SYNTH-P002 <span class="badge">annotated</span></h2>
+<div class="original"><h3>Original paragraph (unchanged)</h3><p>In our assay the enzyme retained 82% residual activity after 30 min at 40 °C, whereas the same preparation retained 64% activity at 50 °C [1].</p></div>
+<div class="annotation"><h3>Editorial annotation E01 (not part of the original publication)</h3><p>The reported residual activity values are conditional on the assay definition used in this work: residual activity is the fraction of initial catalytic rate remaining after incubation, and samples were quenched on ice before the colorimetric readout. This editorial note does not alter the original 82% and 64% values; it records the measurement conditions needed to compare them with other studies.</p><ul class="evidence"><li><code>SRC:source/paper.txt#S0001</code> — “Residual activity was defined as the fraction of initial catalytic rate remaining after incubation”</li><li><code>SRC:source/paper.txt#S0001</code> — “Samples were quenched on ice before the colorimetric readout”</li></ul><p class="meta">Classification: scientific_condition · Certainty: supported · Unresolved: none</p><p class="meta">Cross-checked: MS:working_chapters-B0005, SRC:source/paper.txt#S0001 — Checked the working definition of residual activity in section 2 and the source definition paragraph to confirm the term is used consistently.</p></div>
+</section>
+<section class="target" id="target-SYNTH-P004">
+<h2>SYNTH-P004 <span class="badge">annotated</span></h2>
+<div class="original"><h3>Original paragraph (unchanged)</h3><p>Samples were incubated in sealed tubes and quenched on ice before the colorimetric readout (Table 1).</p></div>
+<div class="annotation"><h3>Editorial annotation E03 (not part of the original publication)</h3><p>The Table 1 readout conditions should be read together with the source's unresolved discrepancy: earlier reports describe a 45 °C half-life of 12 min, whereas these data imply a longer half-life at 40 °C, which the source attributes to different buffer compositions. This note is marked uncertain because the supplied material does not settle this conflict.</p><ul class="evidence"><li><code>SRC:source/paper.txt#S0001</code> — “Samples were quenched on ice before the colorimetric readout”</li><li><code>SRC:source/paper.txt#S0002</code> — “Earlier reports [1] describe a 45 °C half-life of 12 min, whereas the present data imply a longer half-life at 40 °C; the discrepancy remains unresolved because buffer composition differs between studies”</li></ul><p class="meta">Classification: scientific_condition · Certainty: uncertain · Unresolved: Conflict between the earlier reported 45 °C half-life and the present 40 °C data remains unresolved.</p><p class="meta">Cross-checked: MS:working_chapters-B0003, SRC:source/paper.txt#S0002 — Compared the Table 1 readout described in section 2 with the target results paragraph and the source conflict paragraph.</p></div>
+</section>
+<section class="target" id="target-SYNTH-P007">
+<h2>SYNTH-P007 <span class="badge">annotated</span></h2>
+<div class="original"><h3>Original paragraph (unchanged)</h3><p>We did not test temperatures above 50 °C, so the upper stability boundary remains unresolved.</p></div>
+<div class="annotation"><h3>Editorial annotation E04 (not part of the original publication)</h3><p>This limitation is consistent with the source, which states that temperatures above 50 °C were not tested, so the upper stability boundary is not established by these data. The original paragraph is preserved; the annotation only records the source boundary and does not extrapolate stability beyond the tested range.</p><ul class="evidence"><li><code>SRC:source/paper.txt#S0002</code> — “temperatures above 50 °C were not tested, so the upper stability boundary is not established by these data”</li></ul><p class="meta">Classification: limitation · Certainty: supported · Unresolved: none</p><p class="meta">Cross-checked: SRC:source/paper.txt#S0002, MS:working_chapters-B0006 — Compared the stated limitation with the tested conditions recorded in section 2 and the source limitations paragraph.</p></div>
+</section>
+</main>
+<footer>Preview rendered as self-contained HTML (no external assets). Evidence quotes are verified against the supplied source blocks at export time.</footer>
+</body></html>

@@ -1,0 +1,5 @@
+Residual activity and thermostability of the synthetic enzyme. In this work, the enzyme retained 82% residual activity after 30 min at 40 °C and 64% activity after 30 min at 50 °C. Residual activity was defined as the fraction of initial catalytic rate remaining after incubation. Samples were quenched on ice before the colorimetric readout. The pre-exponential factor was assumed constant over the tested range.
+
+Limitations: temperatures above 50 °C were not tested, so the upper stability boundary is not established by these data. Earlier reports [1] describe a 45 °C half-life of 12 min, whereas the present data imply a longer half-life at 40 °C; the discrepancy remains unresolved because buffer composition differs between studies.
+
+References: [1] Example et al. 2019, Journal of Synthetic Enzymology, doi:10.0000/example.2019. [2] Other 2021, Journal of Synthetic Enzymology, doi:10.0000/other.2021.

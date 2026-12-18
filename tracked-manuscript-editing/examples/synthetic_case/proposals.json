@@ -1,0 +1,112 @@
+[
+  {
+    "change_id": "E01",
+    "target_id": "SYNTH-P002",
+    "action": "annotate",
+    "annotation": "The reported residual activity values are conditional on the assay definition used in this work: residual activity is the fraction of initial catalytic rate remaining after incubation, and samples were quenched on ice before the colorimetric readout. This editorial note does not alter the original 82% and 64% values; it records the measurement conditions needed to compare them with other studies.",
+    "classification": "scientific_condition",
+    "basis": "The source defines residual activity and describes the quench step, whereas the target reports 82% and 64% without restating those conditions.",
+    "certainty": "supported",
+    "unresolved": "none",
+    "source_evidence": [
+      {
+        "locator": "SRC:source/paper.txt#S0001",
+        "quote": "Residual activity was defined as the fraction of initial catalytic rate remaining after incubation",
+        "matched": true
+      },
+      {
+        "locator": "SRC:source/paper.txt#S0001",
+        "quote": "Samples were quenched on ice before the colorimetric readout",
+        "matched": true
+      }
+    ],
+    "context_check": {
+      "locators": [
+        "MS:working_chapters-B0005",
+        "SRC:source/paper.txt#S0001"
+      ],
+      "reason": "Checked the working definition of residual activity in section 2 and the source definition paragraph to confirm the term is used consistently."
+    },
+    "target_block": "working_chapters-B0003"
+  },
+  {
+    "change_id": "E02",
+    "target_id": "SYNTH-P002",
+    "action": "annotate",
+    "annotation": "An alternative editorial note: the original assay reports 82% residual activity at 40 °C and 64% at 50 °C after 30 min, values that the source also reports; this note adds no new measurements and flags that the buffer composition was not stated in the supplied target paragraph.",
+    "classification": "limitation",
+    "basis": "Alternative wording for the same target; rejected in favor of the definition-grounded note.",
+    "certainty": "supported",
+    "unresolved": "none",
+    "source_evidence": [
+      {
+        "locator": "SRC:source/paper.txt#S0001",
+        "quote": "the enzyme retained 82% residual activity after 30 min at 40 °C",
+        "matched": true
+      }
+    ],
+    "context_check": {
+      "locators": [
+        "MS:working_chapters-B0005"
+      ],
+      "reason": "Compared the alternative wording with the definition paragraph before deciding it was less informative than the accepted annotation."
+    },
+    "target_block": "working_chapters-B0003"
+  },
+  {
+    "change_id": "E03",
+    "target_id": "SYNTH-P004",
+    "action": "annotate",
+    "annotation": "The Table 1 readout conditions should be read together with the source's unresolved discrepancy: earlier reports describe a 45 °C half-life of 12 min, whereas these data imply a longer half-life at 40 °C, which the source attributes to different buffer compositions. This note is marked uncertain because the supplied material does not settle this conflict.",
+    "classification": "scientific_condition",
+    "basis": "The target describes the readout only; the source records a conflicting half-life statement that affects how the table values can be compared with earlier work.",
+    "certainty": "uncertain",
+    "uncertainty_note": "Buffer composition is not specified in the supplied material, so the source conflict cannot be resolved here.",
+    "unresolved": "Conflict between the earlier reported 45 °C half-life and the present 40 °C data remains unresolved.",
+    "source_evidence": [
+      {
+        "locator": "SRC:source/paper.txt#S0001",
+        "quote": "Samples were quenched on ice before the colorimetric readout",
+        "matched": true
+      },
+      {
+        "locator": "SRC:source/paper.txt#S0002",
+        "quote": "Earlier reports [1] describe a 45 °C half-life of 12 min, whereas the present data imply a longer half-life at 40 °C; the discrepancy remains unresolved because buffer composition differs between studies",
+        "matched": true
+      }
+    ],
+    "context_check": {
+      "locators": [
+        "MS:working_chapters-B0003",
+        "SRC:source/paper.txt#S0002"
+      ],
+      "reason": "Compared the Table 1 readout described in section 2 with the target results paragraph and the source conflict paragraph."
+    },
+    "target_block": "working_chapters-B0006"
+  },
+  {
+    "change_id": "E04",
+    "target_id": "SYNTH-P007",
+    "action": "annotate",
+    "annotation": "This limitation is consistent with the source, which states that temperatures above 50 °C were not tested, so the upper stability boundary is not established by these data. The original paragraph is preserved; the annotation only records the source boundary and does not extrapolate stability beyond the tested range.",
+    "classification": "limitation",
+    "basis": "The source limitations paragraph states the same boundary as the target paragraph; the annotation traces the claim to the source without extrapolating.",
+    "certainty": "supported",
+    "unresolved": "none",
+    "source_evidence": [
+      {
+        "locator": "SRC:source/paper.txt#S0002",
+        "quote": "temperatures above 50 °C were not tested, so the upper stability boundary is not established by these data",
+        "matched": true
+      }
+    ],
+    "context_check": {
+      "locators": [
+        "SRC:source/paper.txt#S0002",
+        "MS:working_chapters-B0006"
+      ],
+      "reason": "Compared the stated limitation with the tested conditions recorded in section 2 and the source limitations paragraph."
+    },
+    "target_block": "working_chapters-B0012"
+  }
+]

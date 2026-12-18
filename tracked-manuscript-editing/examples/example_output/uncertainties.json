@@ -1,0 +1,27 @@
+{
+  "case_id": "SYNTH-EDIT-01",
+  "generated_at": "2026-12-18T23:24:02Z",
+  "items": [
+    {
+      "type": "annotation_uncertainty",
+      "ref": "E03",
+      "certainty": "uncertain",
+      "note": "Buffer composition is not specified in the supplied material, so the source conflict cannot be resolved here."
+    },
+    {
+      "type": "annotation_unresolved",
+      "ref": "E03",
+      "note": "Conflict between the earlier reported 45 °C half-life and the present 40 °C data remains unresolved."
+    },
+    {
+      "type": "source_conflict",
+      "ref": "source_conflicts[0]",
+      "note": "Buffer composition differs between studies and is not specified in the supplied material."
+    }
+  ],
+  "limitations": [
+    "Evaluated only on the supplied material; no external sources were consulted.",
+    "Editorial annotations are clearly marked and are not part of the original publication.",
+    "Preview is a self-contained HTML rendering of the editable manuscript; no PDF/DOCX renderer is assumed."
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "case_id": "SYNTH-EDIT-01",
+  "status": "ok",
+  "generated_at": "2026-12-18T23:24:02Z",
+  "summary": {
+    "targets_requested": 3,
+    "targets_annotated": 3,
+    "annotations_accepted": 3,
+    "annotations_rejected": 1,
+    "versions": 6,
+    "current_version": 6,
+    "content_sha256": "3a5251d1f1c35096eecc45c1a3d775d1af8bfbdf130bd6de67bc43269a7a0e29",
+    "fault_injections_executed": 11,
+    "original_preserved": true
+  },
+  "output_contract_fields": {
+    "case_id": "SYNTH-EDIT-01",
+    "deliverable": "revised_manuscript.md",
+    "preserved_facts": "preserved_facts.json",
+    "evidence_map": "evidence_map.json",
+    "change_log": "change_log.json"
+  },
+  "deliverable": "revised_manuscript.md",
+  "preserved_facts": "preserved_facts.json",
+  "evidence_map": "evidence_map.json",
+  "change_log": "change_log.json",
+  "deliverables": {
+    "revised_manuscript": "revised_manuscript.md",
+    "original_manuscript": "original_manuscript.md",
+    "preview": "preview.html",
+    "evidence_map": "evidence_map.json",
+    "change_log": "change_log.json",
+    "preserved_facts": "preserved_facts.json",
+    "consistency_review": "consistency_review.json",
+    "version_history": "version_history.json",
+    "edit_receipts": "edit_receipts.json",
+    "diff_report": "diff_report.md",
+    "fault_injections": "fault_injections.json",
+    "uncertainties": "uncertainties.json"
+  },
+  "sources": {
+    "files": [
+      {
+        "path": "source/paper.txt",
+        "sha256": "8cd95e252e7310d3e235bb12e15e604308108ee020ae74d40fbe90feb2eb8b8d",
+        "blocks": 3,
+        "chars": 911,
+        "ext": ".txt"
+      }
+    ],
+    "block_count": 3
+  },
+  "uncertainty": [
+    {
+      "type": "annotation_uncertainty",
+      "ref": "E03",
+      "certainty": "uncertain",
+      "note": "Buffer composition is not specified in the supplied material, so the source conflict cannot be resolved here."
+    }
+  ],
+  "unresolved": [
+    {
+      "type": "annotation_unresolved",
+      "ref": "E03",
+      "note": "Conflict between the earlier reported 45 °C half-life and the present 40 °C data remains unresolved."
+    },
+    {
+      "type": "source_conflict",
+      "ref": "source_conflicts[0]",
+      "note": "Buffer composition differs between studies and is not specified in the supplied material."
+    }
+  ],
+  "limitations": [
+    "Only the supplied material was used; no live web/database lookups.",
+    "Annotations are editorial additions; original publication text is unchanged.",
+    "Preview is self-contained HTML; if a PDF/PNG preview is required, render preview.html with an available browser/wkhtml print tool and record the route."
+  ],
+  "run": {
+    "skill": "tracked-manuscript-editing",
+    "python": "3.14.6",
+    "work_dir": "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-7b09c079/work/_selfcheck/work",
+    "outputs_dir": "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-7b09c079/work/_selfcheck/outputs",
+    "template_used": "none"
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "case_id": "SYNTH-EDIT-01",
+  "generated_at": "2026-12-18T23:24:02Z",
+  "summary": {
+    "proposed": 4,
+    "accepted": 3,
+    "rejected": 1,
+    "targets": 3,
+    "annotated_targets": 3
+  },
+  "proposals": [
+    {
+      "change_id": "E01",
+      "target_id": "SYNTH-P002",
+      "status": "accepted",
+      "classification": "scientific_condition",
+      "certainty": "supported",
+      "annotation": "The reported residual activity values are conditional on the assay definition used in this work: residual activity is the fraction of initial catalytic rate remaining after incubation, and samples were quenched on ice before the colorimetric readout. This editorial note does not alter the original 82% and 64% values; it records the measurement conditions needed to compare them with other studies.",
+      "basis": "The source defines residual activity and describes the quench step, whereas the target reports 82% and 64% without restating those conditions."
+    },
+    {
+      "change_id": "E02",
+      "target_id": "SYNTH-P002",
+      "status": "rejected",
+      "classification": "limitation",
+      "certainty": "supported",
+      "annotation": "An alternative editorial note: the original assay reports 82% residual activity at 40 °C and 64% at 50 °C after 30 min, values that the source also reports; this note adds no new measurements and flags that the buffer composition was not stated in the supplied target paragraph.",
+      "basis": "Alternative wording for the same target; rejected in favor of the definition-grounded note."
+    },
+    {
+      "change_id": "E03",
+      "target_id": "SYNTH-P004",
+      "status": "accepted",
+      "classification": "scientific_condition",
+      "certainty": "uncertain",
+      "annotation": "The Table 1 readout conditions should be read together with the source's unresolved discrepancy: earlier reports describe a 45 °C half-life of 12 min, whereas these data imply a longer half-life at 40 °C, which the source attributes to different buffer compositions. This note is marked uncertain because the supplied material does not settle this conflict.",
+      "basis": "The target describes the readout only; the source records a conflicting half-life statement that affects how the table values can be compared with earlier work."
+    },
+    {
+      "change_id": "E04",
+      "target_id": "SYNTH-P007",
+      "status": "accepted",
+      "classification": "limitation",
+      "certainty": "supported",
+      "annotation": "This limitation is consistent with the source, which states that temperatures above 50 °C were not tested, so the upper stability boundary is not established by these data. The original paragraph is preserved; the annotation only records the source boundary and does not extrapolate stability beyond the tested range.",
+      "basis": "The source limitations paragraph states the same boundary as the target paragraph; the annotation traces the claim to the source without extrapolating."
+    }
+  ],
+  "decisions": [
+    {
+      "seq": 1,
+      "ts": "2026-12-18T23:24:01Z",
+      "actor": "agent",
+      "action": "accept",
+      "change_id": "E01",
+      "target_id": "SYNTH-P002",
+      "reason": "definition-grounded note",
+      "version_before": 1,
+      "version_after": 2,
+      "content_sha256_before": "e7c2c77e994780167d32defc001d1559f4a0424d18d3f51aab2ddaf405b97acf",
+      "content_sha256_after": "a034ba5be9fe176ef44b6a6dfa4b4aa82d5d69b78ee7d2742b4bf212013468c2",
+      "accepted_snapshot": {
+        "E01": "034f445b194ccd5f00a8c42e528dd6ee2691e92ee5c622c63a0627a06a20fced"
+      }
+    },
+    {
+      "seq": 2,
+      "ts": "2026-12-18T23:24:01Z",
+      "actor": "agent",
+      "action": "reject",
+      "change_id": "E02",
+      "target_id": "SYNTH-P002",
+      "reason": "overlaps accepted note; less specific",
+      "version_before": 2,
+      "version_after": 2,
+      "content_sha256_before": "a034ba5be9fe176ef44b6a6dfa4b4aa82d5d69b78ee7d2742b4bf212013468c2",
+      "content_sha256_after": "a034ba5be9fe176ef44b6a6dfa4b4aa82d5d69b78ee7d2742b4bf212013468c2",
+      "accepted_snapshot": {
+        "E01": "034f445b194ccd5f00a8c42e528dd6ee2691e92ee5c622c63a0627a06a20fced"
+      }
+    },
+    {
+      "seq": 3,
+      "ts": "2026-12-18T23:24:01Z",
+      "actor": "agent",
+      "action": "accept",
+      "change_id": "E03",
+      "target_id": "SYNTH-P004",
+      "reason": "flags unresolved conflict",
+      "version_before": 2,
+      "version_after": 3,
+      "content_sha256_before": "a034ba5be9fe176ef44b6a6dfa4b4aa82d5d69b78ee7d2742b4bf212013468c2",
+      "content_sha256_after": "09624e7132792fd6a7a382d2a502040a14466a64c97957d262e4c7578b0c8bb1",
+      "accepted_snapshot": {
+        "E01": "034f445b194ccd5f00a8c42e528dd6ee2691e92ee5c622c63a0627a06a20fced",
+        "E03": "31f5b71c17454ec25c414456882d52b7f936ff797896fad1f1c81bc05af23362"
+      }
+    },
+    {
+      "seq": 4,
+      "ts": "2026-12-18T23:24:01Z",
+      "actor": "agent",
+      "action": "accept",
+      "change_id": "E04",
+      "target_id": "SYNTH-P007",
+      "reason": "source-grounded limitation",
+      "version_before": 3,
+      "version_after": 4,
+      "content_sha256_before": "09624e7132792fd6a7a382d2a502040a14466a64c97957d262e4c7578b0c8bb1",
+      "content_sha256_after": "3a5251d1f1c35096eecc45c1a3d775d1af8bfbdf130bd6de67bc43269a7a0e29",
+      "accepted_snapshot": {
+        "E01": "034f445b194ccd5f00a8c42e528dd6ee2691e92ee5c622c63a0627a06a20fced",
+        "E03": "31f5b71c17454ec25c414456882d52b7f936ff797896fad1f1c81bc05af23362",
+        "E04": "0691e130d02496ef0f360a23b590b31da7b0219092b3a64fd1a4af7c82c294e0"
+      }
+    },
+    {
+      "seq": 5,
+      "ts": "2026-12-18T23:24:01Z",
+      "actor": "agent",
+      "action": "rollback",
+      "change_id": null,
+      "target_id": null,
+      "reason": "selfcheck rollback to imported base",
+      "version_before": 4,
+      "version_after": 5,
+      "rolled_back_to": 1,
+      "content_sha256_before": "3a5251d1f1c35096eecc45c1a3d775d1af8bfbdf130bd6de67bc43269a7a0e29",
+      "content_sha256_after": "e7c2c77e994780167d32defc001d1559f4a0424d18d3f51aab2ddaf405b97acf",
+      "accepted_snapshot": {}
+    },
+    {
+      "seq": 6,
+      "ts": "2026-12-18T23:24:01Z",
+      "actor": "agent",
+      "action": "reapply",
+      "change_id": null,
+      "target_id": null,
+      "reason": "selfcheck reapply v4 changes",
+      "version_before": 5,
+      "version_after": 6,
+      "reapplied_from": 4,
+      "content_sha256_before": "e7c2c77e994780167d32defc001d1559f4a0424d18d3f51aab2ddaf405b97acf",
+      "content_sha256_after": "3a5251d1f1c35096eecc45c1a3d775d1af8bfbdf130bd6de67bc43269a7a0e29",
+      "verified_against_source": true,
+      "accepted_snapshot": {
+        "E01": "034f445b194ccd5f00a8c42e528dd6ee2691e92ee5c622c63a0627a06a20fced",
+        "E03": "31f5b71c17454ec25c414456882d52b7f936ff797896fad1f1c81bc05af23362",
+        "E04": "0691e130d02496ef0f360a23b590b31da7b0219092b3a64fd1a4af7c82c294e0"
+      }
+    }
+  ],
+  "human_confirmations": [
+    {
+      "ref": "E03",
+      "what": "confirm the uncertain statement / source conflict",
+      "why": "Buffer composition is not specified in the supplied material, so the source conflict cannot be resolved here."
+    },
+    {
+      "ref": "source_conflicts[0]",
+      "what": "resolve the flagged source conflict/target",
+      "why": "Buffer composition differs between studies and is not specified in the supplied material."
+    },
+    {
+      "ref": "40 °C half-life discrepancy",
+      "what": "author must decide which conflicting source statement governs",
+      "why": "Buffer composition differs between studies and is not specified in the supplied material."
+    }
+  ],
+  "unresolved": [
+    {
+      "type": "annotation_unresolved",
+      "ref": "E03",
+      "note": "Conflict between the earlier reported 45 °C half-life and the present 40 °C data remains unresolved."
+    },
+    {
+      "type": "source_conflict",
+      "ref": "source_conflicts[0]",
+      "note": "Buffer composition differs between studies and is not specified in the supplied material."
+    }
+  ],
+  "versions": [
+    {
+      "version": 1,
+      "op": "import",
+      "parent": null,
+      "change_id": null,
+      "accepted": [],
+      "content_sha256": "e7c2c77e994780167d32defc001d1559f4a0424d18d3f51aab2ddaf405b97acf",
+      "reason": "",
+      "created_at": "2026-12-18T23:24:01Z"
+    },
+    {
+      "version": 2,
+      "op": "accept",
+      "parent": 1,
+      "change_id": "E01",
+      "accepted": [
+        "E01"
+      ],
+      "content_sha256": "a034ba5be9fe176ef44b6a6dfa4b4aa82d5d69b78ee7d2742b4bf212013468c2",
+      "reason": "definition-grounded note",
+      "created_at": "2026-12-18T23:24:01Z"
+    },
+    {
+      "version": 3,
+      "op": "accept",
+      "parent": 2,
+      "change_id": "E03",
+      "accepted": [
+        "E01",
+        "E03"
+      ],
+      "content_sha256": "09624e7132792fd6a7a382d2a502040a14466a64c97957d262e4c7578b0c8bb1",
+      "reason": "flags unresolved conflict",
+      "created_at": "2026-12-18T23:24:01Z"
+    },
+    {
+      "version": 4,
+      "op": "accept",
+      "parent": 3,
+      "change_id": "E04",
+      "accepted": [
+        "E01",
+        "E03",
+        "E04"
+      ],
+      "content_sha256": "3a5251d1f1c35096eecc45c1a3d775d1af8bfbdf130bd6de67bc43269a7a0e29",
+      "reason": "source-grounded limitation",
+      "created_at": "2026-12-18T23:24:01Z"
+    },
+    {
+      "version": 5,
+      "op": "rollback",
+      "parent": 4,
+      "change_id": null,
+      "accepted": [],
+      "content_sha256": "e7c2c77e994780167d32defc001d1559f4a0424d18d3f51aab2ddaf405b97acf",
+      "reason": "selfcheck rollback to imported base",
+      "created_at": "2026-12-18T23:24:01Z"
+    },
+    {
+      "version": 6,
+      "op": "reapply",
+      "parent": 5,
+      "change_id": null,
+      "accepted": [
+        "E01",
+        "E03",
+        "E04"
+      ],
+      "content_sha256": "3a5251d1f1c35096eecc45c1a3d775d1af8bfbdf130bd6de67bc43269a7a0e29",
+      "reason": "selfcheck reapply v4 changes",
+      "created_at": "2026-12-18T23:24:01Z"
+    }
+  ],
+  "note": "Every accept/reject is logged with before/after state hashes; rollback/reapply create new versions and never rewrite history."
+}

@@ -1,0 +1,49 @@
+{
+  "inspection_scope": {
+    "targets": ["REPLACE-WITH-ALL-WORKORDER-TARGET-IDS"],
+    "related_locators": ["SRC:source/paper.txt#S0002", "MS:chapter-B0003"],
+    "note": "Which chapters and source paragraphs were read to verify definitions, methods, results, terminology, citations and conflicts."
+  },
+  "terminology": [
+    {
+      "term": "REPLACE-WITH-A-TERM-USED-IN-THE-TARGET",
+      "definition": "Definition as stated in the supplied material.",
+      "uses": [
+        {"locator": "SRC:source/paper.txt#S0002", "quote": "EXACT VERBATIM DEFINITION SENTENCE"},
+        {"locator": "MS:chapter-B0002", "quote": "EXACT VERBATIM SENTENCE FROM THE MANUSCRIPT"}
+      ],
+      "applies_to": ["REPLACE-WITH-TARGET-ID"],
+      "consistent": true,
+      "note": ""
+    }
+  ],
+  "reference_anchors": [
+    {
+      "label": "[1]",
+      "locator": "SRC:source/paper.txt#S0005",
+      "quote": "EXACT VERBATIM REFERENCE ANCHOR TEXT",
+      "applies_to": ["REPLACE-WITH-TARGET-ID"],
+      "note": ""
+    }
+  ],
+  "scientific_conditions": [
+    {
+      "condition": "REPLACE-WITH-A-SCIENTIFIC-CONDITION-FROM-THE-SOURCE",
+      "locator": "SRC:source/paper.txt#S0003",
+      "quote": "EXACT VERBATIM CONDITION SENTENCE",
+      "affects_targets": ["REPLACE-WITH-TARGET-ID"]
+    }
+  ],
+  "source_conflicts": [
+    {
+      "topic": "REPLACE-WITH-CONFLICT-TOPIC-OR-REMOVE-THE-ITEM",
+      "statements": [
+        {"locator": "SRC:source/paper.txt#S0006", "quote": "EXACT VERBATIM STATEMENT A"},
+        {"locator": "MS:chapter-B0002", "quote": "EXACT VERBATIM STATEMENT B"}
+      ],
+      "resolution": "unresolved",
+      "note": "What prevents resolution and who must decide.",
+      "affects_targets": ["REPLACE-WITH-TARGET-ID"]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "change_id": "E01",
+    "target_id": "REPLACE-WITH-WORKORDER-TARGET-ID",
+    "action": "annotate",
+    "annotation": "2-4 sentences: restate the target's claim/condition using its own terms, state the source-grounded scientific condition/limitation/clarification, and mark what remains uncertain. Explicitly frame this as an editorial note, not part of the original publication. Do not change numbers or units.",
+    "classification": "scientific_condition",
+    "basis": "Why this annotation is justified and needed (at least 12 characters).",
+    "certainty": "supported",
+    "uncertainty_note": "",
+    "unresolved": "none",
+    "source_evidence": [
+      {
+        "locator": "SRC:source/paper.txt#S0001",
+        "quote": "EXACT VERBATIM SENTENCE FROM THE SOURCE BLOCK"
+      }
+    ],
+    "context_check": {
+      "locators": ["MS:chapter-B0002", "SRC:source/paper.txt#S0002"],
+      "reason": "Which related definition/method/result block was inspected and how it shapes this annotation (at least 20 characters)."
+    }
+  }
+]

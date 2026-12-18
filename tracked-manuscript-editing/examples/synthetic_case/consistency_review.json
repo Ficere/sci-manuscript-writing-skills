@@ -1,0 +1,91 @@
+{
+  "inspection_scope": {
+    "targets": [
+      "SYNTH-P002",
+      "SYNTH-P004",
+      "SYNTH-P007"
+    ],
+    "related_locators": [
+      "SRC:source/paper.txt#S0001",
+      "MS:working_chapters-B0005",
+      "MS:working_chapters-B0006",
+      "SRC:source/paper.txt#S0002",
+      "SRC:source/paper.txt#S0002",
+      "SRC:source/paper.txt#S0003"
+    ],
+    "note": "Target paragraphs were read with the definitions/methods/results chapters and the corresponding source paragraphs."
+  },
+  "terminology": [
+    {
+      "term": "residual activity",
+      "definition": "fraction of initial catalytic rate remaining after incubation",
+      "uses": [
+        {
+          "locator": "SRC:source/paper.txt#S0001",
+          "quote": "Residual activity was defined as the fraction of initial catalytic rate remaining after incubation"
+        },
+        {
+          "locator": "MS:working_chapters-B0005",
+          "quote": "Residual activity is defined here as the fraction of initial catalytic rate remaining after incubation"
+        }
+      ],
+      "applies_to": [
+        "SYNTH-P002",
+        "SYNTH-P004",
+        "SYNTH-P007"
+      ],
+      "consistent": true,
+      "note": "The working chapter and the source use the same definition; the 82%/64% values are percentages of residual activity."
+    }
+  ],
+  "reference_anchors": [
+    {
+      "label": "[1]",
+      "locator": "SRC:source/paper.txt#S0003",
+      "quote": "References: [1] Example et al. 2019, Journal of Synthetic Enzymology, doi:10.0000/example.2019.",
+      "applies_to": [
+        "SYNTH-P002"
+      ],
+      "note": "Citation [1] anchors the 82%/64% values."
+    }
+  ],
+  "scientific_conditions": [
+    {
+      "condition": "samples quenched on ice before colorimetric readout",
+      "locator": "SRC:source/paper.txt#S0001",
+      "quote": "Samples were quenched on ice before the colorimetric readout",
+      "affects_targets": [
+        "SYNTH-P004"
+      ]
+    },
+    {
+      "condition": "measured residual activity depends on the stated assay definition",
+      "locator": "SRC:source/paper.txt#S0001",
+      "quote": "Residual activity was defined as the fraction of initial catalytic rate remaining after incubation",
+      "affects_targets": [
+        "SYNTH-P002"
+      ]
+    }
+  ],
+  "source_conflicts": [
+    {
+      "topic": "40 °C half-life discrepancy",
+      "statements": [
+        {
+          "locator": "SRC:source/paper.txt#S0002",
+          "quote": "Earlier reports [1] describe a 45 °C half-life of 12 min, whereas the present data imply a longer half-life at 40 °C; the discrepancy remains unresolved because buffer composition differs between studies"
+        },
+        {
+          "locator": "MS:working_chapters-B0003",
+          "quote": "In our assay the enzyme retained 82% residual activity after 30 min at 40 °C, whereas the same preparation retained 64% activity at 50 °C [1]."
+        }
+      ],
+      "resolution": "unresolved",
+      "note": "Buffer composition differs between studies and is not specified in the supplied material.",
+      "affects_targets": [
+        "SYNTH-P002",
+        "SYNTH-P004"
+      ]
+    }
+  ]
+}

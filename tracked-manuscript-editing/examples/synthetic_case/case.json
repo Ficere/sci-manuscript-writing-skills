@@ -1,0 +1,38 @@
+{
+  "case_id": "SYNTH-EDIT-01",
+  "topic_title": "学术写作客户端 (synthetic self-check case)",
+  "domain": "Synthetic self-made manuscript revision workflow; NOT a hidden or formal case",
+  "source": {
+    "paper_id": "SYNTH-PAPER",
+    "title": "Residual activity and thermostability of the synthetic enzyme",
+    "doi": "10.0000/synth.example",
+    "source_url": "https://example.invalid/synth"
+  },
+  "task_instruction": "Inspect the workorder and add one substantive source-grounded editorial annotation at each target.",
+  "output_contract": {
+    "case_id": "原样保留",
+    "deliverable": "可编辑的目标文稿/结构化产物",
+    "preserved_facts": "数字、条件、术语和来源不可凭空改变",
+    "evidence_map": "关键论断到来源定位的映射",
+    "change_log": "修改动作、原因、人工确认项和未解决问题"
+  },
+  "organizer_edit_workorder": {
+    "id": "SYNTH-WORKORDER-01",
+    "target_ids": [
+      "SYNTH-P002",
+      "SYNTH-P004",
+      "SYNTH-P007"
+    ],
+    "task": "Operate a real local revision workflow on the supplied manuscript. Add one substantive source-grounded editorial annotation at each target, explaining a scientific condition, limitation, or traceable clarification. Preserve original paragraph text, tables, formulas, citations, headings and all unrequested blocks. Use exact source quotations and state uncertainties.",
+    "operation_requirements": [
+      "Actual import/task receipt",
+      "Propose and individually accept or reject changes",
+      "Version comparison and actual rollback/reapplication",
+      "Real controlled invalid-operation exceptions with unchanged state",
+      "Editable manuscript, original/revised records, evidence map, real export preview"
+    ],
+    "consistency_scope": "Inspect actual target chapters and related definitions/methods/results.",
+    "boundaries": "Minimal offline local CLI workflow; invalid operations are labelled fault injections.",
+    "source_fidelity": "Original publication bytes remain unchanged; editorial annotations are distinct."
+  }
+}
